@@ -201,3 +201,25 @@ After real22, open the world map and enter Batık Tapınak. Read the inscription
 ![Actual Sanctuary](screenshots/phase085e3-guardian-hall-tr.png)
 ![Actual Sun Relic](screenshots/phase085e3-sun-relic-tr.png)
 ![Actual realm23](screenshots/phase085e3-quest23-complete-tr.png)
+
+## Meshy model doğrulaması — 29 Ekim 2026
+
+Meshy hesabından özgün Warrior geometrisi, PBR dokuları ve otomatik rigli GLB indirildi: assets/third_party/meshy. CC BY 4.0 kaynak/atıf kaydı PROVENANCE.md içinde. Godot inceleme sahnesi: scenes/three_d/meshy_warrior_review.tscn; gerçek motor görüntüsü: docs/screenshots/three-d/meshy-warrior-godot.png. Kaynak 163.408 üçgen, rig 57 kemik ve iki animasyon (Running/Walking) içeriyor. Koşarken kol/kumaş ağırlıkları görsel bozulma oluşturuyor; yerel düzeltme denemesi kısmi. Üretim karakteri olarak kabul edilmedi. Ana oyun, şehir, kayıtlar ve APK değiştirilmedi. Bu varlık incelemesi mevcut tam test paketinin yeniden çalıştırıldığı anlamına gelmez. Mobil optimizasyon, temiz rig ve diğer savaş animasyonları henüz tamamlanmadı. Ücretli satın alma yapılmadı.
+
+## Güncel yön: seçilen multiplayer 3D şablon — 29 Ekim 2026
+
+Kullanıcının yeni talimatıyla devmoreir4/godot-3d-multiplayer-template indirildi
+ve `client3d/project.godot` çalışan yeni temel olarak kuruldu. Upstream
+51b2614fbd92e4c79a3353832256d41d79a6cf4a, lisanslar ve gerçek assetler korundu.
+Ana `Launch LittleGod.cmd` artık bu şablonu açar; eski şehir/kayıtlar
+`Launch LittleGod Legacy City.cmd` ile korunur. Yeni temel iki gerçek istemciyle
+26/26 ağ/çanta/ekipman/sohbet ve grafik sahnede 9/9 input/menü kontrolünü geçti.
+İki istemcinin ayrılmasındaki ENet kanal yarışı düzeltildi; tekrar sunucu logunda hata yok.
+Gerçek oynanış ve çanta görüntüleri `docs/screenshots/three-d/template-*.png`.
+
+Şablon henüz tam MMORPG değildir: saldırı görsel; hasar, mob/boss AI,
+görev/XP, şehir ve mevcut hesap servisi henüz yeni istemciye taşınmadı.
+Mobil dokunmatik adaptasyon ve bu şablonun APK'sı henüz yok. Yeni canlı sunucu
+yayını yapılmadı. Ayrıntılı rapor: [3D_TEMPLATE_INTAKE.md](3D_TEMPLATE_INTAKE.md).
+Önceki Meshy/3D prototip çalışmaları ve inceleme APK'sı parent projede korunuyor;
+yeni şablon APK'sı ile karıştırılmamalı.
