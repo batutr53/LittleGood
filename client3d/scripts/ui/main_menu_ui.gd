@@ -5,7 +5,7 @@ signal host_pressed(nickname: String, skin: String)
 signal join_pressed(nickname: String, skin: String, address: String)
 signal quit_pressed
 
-const SKIN_OPTIONS: Array[String] = ["Blue", "Yellow", "Green", "Red"]
+const SKIN_OPTIONS: Array[String] = ["Warrior", "Priest", "Mage", "Rogue"]
 const SAFE_AREA_MARGIN := 24.0
 
 @onready var skin_input: OptionButton = $MainContainer/MainMenu/Option2/SkinInput
@@ -69,3 +69,4 @@ func _update_responsive_layout() -> void:
 
 func get_skin() -> String:
 	return skin_input.get_item_text(skin_input.selected).to_lower()
+

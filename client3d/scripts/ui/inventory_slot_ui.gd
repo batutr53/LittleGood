@@ -57,7 +57,7 @@ func _show_empty_slot():
 
 
 func _show_item_slot():
-	var item = ItemDatabase.get_item(inventory_data.item_id)
+	var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(inventory_data.item_id)
 	if not item:
 		_show_empty_slot()
 		return
@@ -97,7 +97,7 @@ func _on_mouse_exited():
 
 func _emit_current_hover_state() -> void:
 	if inventory_data and not inventory_data.is_empty():
-		var item := ItemDatabase.get_item(inventory_data.item_id)
+		var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(inventory_data.item_id)
 		if item:
 			item_hovered.emit(slot_index, item)
 			return
@@ -123,7 +123,7 @@ func _get_drag_data(_position: Vector2):
 	if not inventory_data or inventory_data.is_empty():
 		return null
 
-	var item = ItemDatabase.get_item(inventory_data.item_id)
+	var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(inventory_data.item_id)
 	if not item:
 		return null
 
@@ -145,3 +145,6 @@ func _get_drag_data(_position: Vector2):
 func _notification(what):
 	if what == NOTIFICATION_DRAG_END:
 		item_icon.modulate = Color.WHITE
+
+
+

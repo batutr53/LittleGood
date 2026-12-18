@@ -155,6 +155,11 @@ func _align_pickup_area_with_camera() -> void:
 func _physics_process(delta):
 	if not multiplayer.has_multiplayer_peer() or not is_multiplayer_authority():
 		return
+	var level = get_tree().get_first_node_in_group("LittleGodSession")
+	if level:
+		level.controller(self,delta)
+		velocity=Vector3.ZERO
+		return
 
 	var current_scene = get_tree().get_current_scene()
 	var should_freeze = false
@@ -494,7 +499,7 @@ func request_add_item(item_id: String, quantity: int = 1):
 		push_warning("Invalid quantity: " + str(quantity))
 		return
 
-	var item = ItemDatabase.get_item(item_id)
+	var item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(item_id)
 	if not item:
 		push_warning("Item not found: " + item_id)
 		return
@@ -513,7 +518,7 @@ func request_add_single_item(item_id: String) -> bool:
 	if player_inventory == null:
 		return false
 
-	var item = ItemDatabase.get_item(item_id)
+	var item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(item_id)
 	if not item:
 		push_warning("Item not found: " + item_id)
 		return false
@@ -771,7 +776,7 @@ func _add_starting_items():
 	if not player_inventory:
 		return
 
-	var backpack := ItemDatabase.get_item("backpack")
+	var backpack: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item("backpack")
 	if backpack:
 		player_inventory.add_item(backpack, 1)
 
@@ -791,7 +796,7 @@ func _add_starting_items():
 	]
 
 	for item_id in starting_item_ids:
-		var item = ItemDatabase.get_item(item_id)
+		var item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(item_id)
 		if item:
 			player_inventory.add_item(item, 1)
 
@@ -846,7 +851,7 @@ func _get_collectible_items_in_front() -> Array[ItemRigidBody3D]:
 
 	for body in pickup_area.get_overlapping_bodies():
 		var item := body as ItemRigidBody3D
-		if item and not item.item_id.is_empty() and ItemDatabase.get_item(item.item_id):
+		if item and not item.item_id.is_empty() and (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(item.item_id):
 			collectible_items.append(item)
 	return collectible_items
 

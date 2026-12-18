@@ -47,10 +47,57 @@ UDP 8080 çalışması sürer. Yerel testler UDP 18081 kullanır.
 node'u queue_free öncesinde ağaçtan ayrılır; senkronizasyon anında durur.
 Tekrar koşuda sunucu hata listesi boş kaldı.
 
+## LittleGod oyun katmanı — 29 Ekim 2026
+
+`client3d/scripts/littlegod/` şablonun üstüne eklenen uyarlama katmanıdır.
+Orijinal Godot projeleri `client3d/legacy/` altına kopyalanır; bunlar özgün
+LittleGod kaynak kodu ve oyun kurallarıdır. `devtools/sync_client3d_core.py`
+ile sürümlü kaynak senkronlanabilir. Yeni `session.gd` oyuncu profillerini ve
+komutları sunucuda tutar, eski `Adventure.step`, `enemy_phase`, `interact`,
+`Hero`, `RPG progression`, `Kingdom`, `Industry`, `Estate`, `Colony` ve
+`Regions` kurallarını çalıştırır. Bu sayede sefer hareketi, vuruş/hasar,
+düşman HP ve tepkisi, ölüm, ganimet/XP, sınıf, stat/skill puanı, ekipman,
+bölge kapıları, üretim, bina/işçi ve ürün toplama aynı simülasyon verisine
+bağlandı. Sefer bölgeleri eski harita koordinatlarından 3D zemin ve engel
+yerleşimine çevrilir; Warrior ve mevcut Meshy ekipman profili sahnede
+gösterilir. İlk sürümde diğer oyuncular aynı bölgedeki düşmanları ve odayı
+paylaşır; ekonomileri oyuncu başına özeldir.
+
+Yeni HUD'da HP/MP, bölge, hedef HP, sohbet, çanta, beceri, görev, üs ve bölge
+panelleri var. Ekrandaki saldırı/beceri/kaçınma/iksir/topla düğmeleri komutları
+sunucuya yollar. Mobil dokunmatik sol analog hareketi ve panel açıkken hareketi
+durdurma eklendi. Çanta gerçek `industry.items` örneklerini, sınıf gereksinimini,
+etkileri ve takılı durumu gösterir; geçerli eşya kuşanma/çıkarma sunucuda
+doğrulanır. Stat artırımı yerel önizleme, tek işlemde onay şeklinde; seferde
+değişiklik reddedilir. Üs paneli işçi durumlarını, bina seviyesini/inşaatını ve
+hazır ürünleri listeler; geçersiz bina hücresi için uygun boş hücre aranır.
+
+### Bu hâlâ tamamlanmış bir MMO/3D yeniden yapım değildir
+
+- Meshy Warrior ve bazı çevre modelleri taşındı; tüm sınıfların, zırhların,
+  silahların ve mobların rigli, türe özgü üretim modelleri taşınmadı. Birçok
+  düşman geçici geometri kullanır.
+- Bütün LittleGod dünya/yerleşim ızgarası 3D sahnede bina bina kurulmuş değildir;
+  şehir paneli simülasyonu kontrol eder. Binalar için serbest 3D seçme, taşıma,
+  yükseltme ve kaynak düğümlerini tıklayarak toplama henüz görsel olarak
+  bağlanmadı. Üs kontrolünden başlatılan yapılar en yakın geçerli hücreye kurulur.
+- Beceri düğmesi şimdilik sunucuda birinci beceri yuvasına bağlıdır; birden fazla
+  yetenek yuvası seçici HUD'a henüz eklenmedi. Görev paneli ilerleme özetidir;
+  bütün görevleri kabul/ödül kullanıcı akışıyla listelemez.
+- Seçilen şablon menüsü LAN host/join ve oyuncu adını sağlar; hesap oturumu,
+  kalıcı çevrimiçi kayıt, gerçek bölge/kanal sunucusu ve anti-cheat servisi
+  kurulmadı. Sunucu profili şu anda oturum belleğindedir; yeniden başlatmada
+  kalıcı saklama yoktur.
+- İki istemci doğrulaması var, fakat uzak WAN sunucusu, Android APK'sı ve fiziksel
+  telefon doğrulaması bu entegrasyon turunda yapılmadı. Kullanıcı Escape ile
+  Computer Use'u durdurduğundan bu turda canlı ekran görüntüsü incelemesi
+  yapılamadı; aşağıdaki mevcut görüntüler önceki, LittleGod katmanı eklenmemiş
+  şablonun oynanış/çantasıdır.
+
 ## Doğrulama
 
 - Godot 4.7.2 ile headless import başarılı.
-- Gerçek dedicated server + iki ayrı Godot istemcisi: **26/26** kontrol geçti.
+- Gerçek dedicated server + iki ayrı Godot istemcisi: **46/46** kontrol geçti.
   Her iki oyuncunun bağlanması, iki model, başlangıç eşyaları, gerçek equip RPC,
   karşı istemcide ekipman görünümü, iki yönlü sohbet, non-owner equip reddi,
   çanta X ve sohbet kapanması doğrulandı.
@@ -63,6 +110,12 @@ Tekrar koşuda sunucu hata listesi boş kaldı.
   `D:/LittleGod/builds/template-tests/server.log`,
   `D:/LittleGod/builds/template-gui-host.log`.
 - Tekrar çalıştırma: Python ile `D:/LittleGod/devtools/test_template_network.py`.
+- Son güncel sonuç: `D:/LittleGod/builds/template-tests/report.json`.
+- Headless Godot 4.7.2 client3d import ve başlangıç kontrolü başarılı; iki istemcili
+  testin server error listesi boş.
+- HUD'nin gerçekten oluşması, LittleGod çanta içeriğinin dolu metinle çizilmesi,
+  hedef düşman seçimi, panel açıkken hareket kilidi ve X ile kapanması da iki
+  istemcide denendi.
 - Orijinal parent simülasyon testleri: son koşu **51/51**.
   Tarihsel 822 kontrolün tamamının tekrar çalıştırıldığı iddia edilmiyor.
 

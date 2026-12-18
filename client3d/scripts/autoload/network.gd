@@ -130,13 +130,13 @@ func _finish_session() -> void:
 
 func skin_str_to_e(s):
 	match str(s).strip_edges().to_lower():
-		"blue":
+		"blue","warrior":
 			return Character.SkinColor.BLUE
-		"yellow":
+		"yellow","priest":
 			return Character.SkinColor.YELLOW
-		"green":
+		"green","mage":
 			return Character.SkinColor.GREEN
-		"red":
+		"red","rogue":
 			return Character.SkinColor.RED
 		_:
 			return Character.SkinColor.BLUE
@@ -209,3 +209,4 @@ func sanitize_skin_value(value) -> Character.SkinColor:
 			_:
 				return Character.SkinColor.BLUE
 	return skin_str_to_e(str(value))
+

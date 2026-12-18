@@ -1,0 +1,86 @@
+[
+  {
+    "file": "assets\\third_party\\quaternius\\knight\\KnightCharacter.fbx",
+    "bytes": 2092236,
+    "sha256": "41f2616fb4a42f9d35e242bbed1450ededc7537def4bf38cbb11b4e54ff2bf21",
+    "source": "https://drive.google.com/file/d/1f-Y_lNExN-eAp2XCMVokY9x3xy6-4Aen/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\knight\\Sword.fbx",
+    "bytes": 30540,
+    "sha256": "6318f52dd847cc9c5ca4136a92acc08fe38276261a0ade8a1ada42d9ba88f0ea",
+    "source": "https://drive.google.com/file/d/11HF-QCMFYmfIE90XPnwKDpSDGNELYtxq/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\knight\\Helmet1.fbx",
+    "bytes": 37724,
+    "sha256": "7f1f247b0f596d3673a9c1db46ee25c4700659cc3d938bf0f1e0741889543372",
+    "source": "https://drive.google.com/file/d/1LoZMSzTetIAjaIB6PutU0wbGmmIuC-Ww/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\knight\\ShoulderPads.fbx",
+    "bytes": 16876,
+    "sha256": "e294173f3598e9e909b4cf0ec816021e5f434aea5717ec5ad194a06a661650a1",
+    "source": "https://drive.google.com/file/d/1Y5_IVsEGHDMKCBF3GGhB4krOdlrIeylS/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\Bell_Tower.fbx",
+    "bytes": 212732,
+    "sha256": "99717387e1809a9928a3082fa5499fe0238899f659367e8b5464107ff5026acd",
+    "source": "https://drive.google.com/file/d/14Flm0QNRcWHsrho7sugv9wp2jTxi4tHB/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\Blacksmith.fbx",
+    "bytes": 169836,
+    "sha256": "bee01a36a4cfaef62277e4f87fd6ba22db6a3a75814d93c43c700799c89debd0",
+    "source": "https://drive.google.com/file/d/1jJXgJ1reaMrLWMXbO7pKp0I_bpWRiUHI/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\House_1.fbx",
+    "bytes": 115132,
+    "sha256": "437024abc6b756f859b69844b644c4bdbc3178c759af900f40d913f34ffce536",
+    "source": "https://drive.google.com/file/d/1CznBFGM58ugGFg5b4u8N4ZSyfzjevXkb/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\House_2.fbx",
+    "bytes": 143676,
+    "sha256": "e11cb0d7e14be92e7269973b764fca0e55c064ad15a22994eab719d31fb5c527",
+    "source": "https://drive.google.com/file/d/1naWTcs7gFETD6yUYlWzXrorhhxAICRgk/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\House_3.fbx",
+    "bytes": 98428,
+    "sha256": "42a853231116c948f42ed0106b6599f9ba212e23ba6bd5a989e1a7161dcefaa1",
+    "source": "https://drive.google.com/file/d/19A8CL2KZctW-2xP6JQcuzB2INjBXzfJq/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\House_4.fbx",
+    "bytes": 66172,
+    "sha256": "aeb5402bfa482dbf142a049ebc396ffc44824dc1a260a3a289df01875936ab01",
+    "source": "https://drive.google.com/file/d/1BV4A-8kpAHVU2dRTJngPmtMmyT1vHq9q/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\Inn.fbx",
+    "bytes": 169260,
+    "sha256": "2e1d2b3b2cca22b250939aa28bf2b2aba0de6bd7f0cc9f3f4f4fa6e291adaef2",
+    "source": "https://drive.google.com/file/d/1xvTGMIJ8tRqbuuZo5igMoUt0egER_4GI/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\Mill.fbx",
+    "bytes": 154620,
+    "sha256": "8f2d20be4364fccfa1638ea7ed2c3861c2845fe84942519f06180066a18cc3b7",
+    "source": "https://drive.google.com/file/d/1FYWy4FdEZPZRYqaNX_FjsGrfOEGlqFvm/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\Sawmill.fbx",
+    "bytes": 96988,
+    "sha256": "91f172546c3137c8b9f5ee5e5ec14a33ad54835d0769643fe09927602dc93dfb",
+    "source": "https://drive.google.com/file/d/1friDXxZSl0yyttYiVAErWChPo6dp7QaG/view"
+  },
+  {
+    "file": "assets\\third_party\\quaternius\\village\\Stable.fbx",
+    "bytes": 136620,
+    "sha256": "53b90ec4917952b0191367337209ba2000b9bab2d7615fcfa98f51110afae640",
+    "source": "https://drive.google.com/file/d/1amqDgwzBR090BadYRbnJmXTbwNK2RLfz/view"
+  }
+]

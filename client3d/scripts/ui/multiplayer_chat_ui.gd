@@ -153,3 +153,4 @@ func clear_chat() -> void:
 	message.release_focus()
 	message.hide()
 	chat_visible = false
+

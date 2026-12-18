@@ -1,0 +1,88 @@
+{
+  "warrior": {
+    "triangles": 12103,
+    "bones": 24,
+    "parts": 5,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ],
+    "rig_source": "warrior_pro_running_source.glb",
+    "actions_source": "warrior_pro_actions_source.glb"
+  },
+  "warrior_light": {
+    "triangles": 12499,
+    "bones": 24,
+    "parts": 5,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ],
+    "rig_source": "warrior_light_pro_running_source.glb",
+    "actions_source": "warrior_light_pro_actions_source.glb"
+  },
+  "priest": {
+    "triangles": 12265,
+    "bones": 24,
+    "parts": 5,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ],
+    "rig_source": "priest_pro_running_source.glb",
+    "actions_source": "priest_pro_actions_source.glb"
+  },
+  "mage": {
+    "triangles": 12042,
+    "bones": 24,
+    "parts": 5,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ],
+    "rig_source": "mage_pro_running_source.glb",
+    "actions_source": "mage_pro_actions_source.glb"
+  },
+  "rogue": {
+    "triangles": 12469,
+    "bones": 24,
+    "parts": 5,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death",
+      "BowAttack"
+    ],
+    "rig_source": "rogue_pro_running_source.glb",
+    "actions_source": "rogue_pro_actions_source.glb"
+  }
+}

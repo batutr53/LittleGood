@@ -1,0 +1,86 @@
+[gd_scene load_steps=5 format=3]
+[sub_resource type="StandardMaterial3D" id="armor"]
+albedo_color = Color(0.75,0.69,0.46, 1)
+roughness = 0.72
+[sub_resource type="StandardMaterial3D" id="metal"]
+albedo_color = Color(0.63, 0.69, 0.72, 1)
+metallic = 0.45
+[sub_resource type="BoxMesh" id="box"]
+size = Vector3(1,1,1)
+[sub_resource type="SphereMesh" id="head"]
+radius = 0.22
+height = 0.44
+[node name="Priest" type="Node3D"]
+[node name="Torso" type="MeshInstance3D" parent="."]
+position = Vector3(0,1.12,0)
+scale = Vector3(0.65,0.65,0.34)
+mesh = SubResource("box")
+material_override = SubResource("armor")
+[node name="Head" type="MeshInstance3D" parent="."]
+position = Vector3(0,1.7,0)
+scale = Vector3(1,1,1)
+mesh = SubResource("head")
+material_override = SubResource("metal")
+[node name="Belt" type="MeshInstance3D" parent="."]
+position = Vector3(0,0.85,0)
+scale = Vector3(0.7,0.12,0.39)
+mesh = SubResource("box")
+material_override = SubResource("metal")
+[node name="LeftArm" type="Node3D" parent="."]
+position = Vector3(-0.43,1.4,0)
+[node name="Shoulder" type="MeshInstance3D" parent="LeftArm"]
+position = Vector3(0,0,0)
+scale = Vector3(0.34,0.24,0.42)
+mesh = SubResource("box")
+material_override = SubResource("metal")
+[node name="Arm" type="MeshInstance3D" parent="LeftArm"]
+position = Vector3(0,-0.3,0)
+scale = Vector3(0.2,0.6,0.22)
+mesh = SubResource("box")
+material_override = SubResource("armor")
+[node name="RightArm" type="Node3D" parent="."]
+position = Vector3(0.43,1.4,0)
+[node name="Shoulder" type="MeshInstance3D" parent="RightArm"]
+position = Vector3(0,0,0)
+scale = Vector3(0.34,0.24,0.42)
+mesh = SubResource("box")
+material_override = SubResource("metal")
+[node name="Arm" type="MeshInstance3D" parent="RightArm"]
+position = Vector3(0,-0.3,0)
+scale = Vector3(0.2,0.6,0.22)
+mesh = SubResource("box")
+material_override = SubResource("armor")
+[node name="LeftLeg" type="Node3D" parent="."]
+position = Vector3(-0.2,0.8,0)
+[node name="Leg" type="MeshInstance3D" parent="LeftLeg"]
+position = Vector3(0,-0.32,0)
+scale = Vector3(0.24,0.64,0.25)
+mesh = SubResource("box")
+material_override = SubResource("armor")
+[node name="Boot" type="MeshInstance3D" parent="LeftLeg"]
+position = Vector3(0,-0.67,-0.07)
+scale = Vector3(0.28,0.17,0.43)
+mesh = SubResource("box")
+material_override = SubResource("metal")
+[node name="RightLeg" type="Node3D" parent="."]
+position = Vector3(0.2,0.8,0)
+[node name="Leg" type="MeshInstance3D" parent="RightLeg"]
+position = Vector3(0,-0.32,0)
+scale = Vector3(0.24,0.64,0.25)
+mesh = SubResource("box")
+material_override = SubResource("armor")
+[node name="Boot" type="MeshInstance3D" parent="RightLeg"]
+position = Vector3(0,-0.67,-0.07)
+scale = Vector3(0.28,0.17,0.43)
+mesh = SubResource("box")
+material_override = SubResource("metal")
+[node name="Weapon" type="MeshInstance3D" parent="RightArm"]
+position = Vector3(0,-0.25,-0.4)
+scale = Vector3(0.1,1.05,0.12)
+mesh = SubResource("box")
+material_override = SubResource("metal")
+[node name="Shield" type="MeshInstance3D" parent="LeftArm"]
+position = Vector3(0,-0.25,-0.18)
+scale = Vector3(0.1,0.75,0.55)
+mesh = SubResource("box")
+material_override = SubResource("armor")

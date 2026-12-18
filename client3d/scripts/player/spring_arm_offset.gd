@@ -84,3 +84,4 @@ func _apply_perspective() -> void:
 		_spring_arm.position = Vector3(0.0, third_person_height, 0.0)
 		if _camera:
 			_camera.fov = third_person_fov
+

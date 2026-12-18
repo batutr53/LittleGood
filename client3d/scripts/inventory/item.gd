@@ -25,3 +25,4 @@ enum ContextOptions {
 @export var context_options: Array[Item.ContextOptions] = []
 
 @export var scene_path: String = ""
+

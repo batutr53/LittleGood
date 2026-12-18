@@ -1,0 +1,79 @@
+[gd_scene load_steps=16 format=3]
+[sub_resource type="StandardMaterial3D" id="stone"]
+albedo_color = Color(0.42, 0.43, 0.37, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="lightstone"]
+albedo_color = Color(0.61, 0.58, 0.46, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="wood"]
+albedo_color = Color(0.24, 0.14, 0.08, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="plank"]
+albedo_color = Color(0.43, 0.29, 0.16, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="roof"]
+albedo_color = Color(0.28, 0.17, 0.15, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="metal"]
+albedo_color = Color(0.13, 0.15, 0.15, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="cloth"]
+albedo_color = Color(0.46, 0.13, 0.1, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="flame"]
+albedo_color = Color(1, 0.46, 0.08, 1)
+roughness = 0.85
+shading_mode = 0
+emission_enabled = true
+emission = Color(1, 0.25, 0.02, 1)
+emission_energy_multiplier = 2.0
+[sub_resource type="BoxMesh" id="m1"]
+size = Vector3(0.65, 0.24, 0.65)
+material = SubResource("stone")
+[sub_resource type="BoxMesh" id="m2"]
+size = Vector3(0.25, 1, 0.25)
+material = SubResource("metal")
+[sub_resource type="BoxMesh" id="m3"]
+size = Vector3(0.7, 0.22, 0.7)
+material = SubResource("metal")
+[sub_resource type="BoxMesh" id="m4"]
+size = Vector3(0.06, 0.5, 0.65)
+material = SubResource("metal")
+[sub_resource type="BoxMesh" id="m5"]
+size = Vector3(0.06, 0.5, 0.65)
+material = SubResource("metal")
+[sub_resource type="BoxMesh" id="m6"]
+size = Vector3(0.28, 0.55, 0.28)
+material = SubResource("flame")
+[sub_resource type="BoxMesh" id="m7"]
+size = Vector3(0.38, 0.25, 0.38)
+material = SubResource("flame")
+[node name="brazier" type="Node3D"]
+[node name="Foot1" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.12, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m1")
+[node name="Pedestal2" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.65, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m2")
+[node name="Bowl3" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.2, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m3")
+[node name="Basket4" type="MeshInstance3D" parent="."]
+position = Vector3(-0.27, 1.4, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m4")
+[node name="Basket5" type="MeshInstance3D" parent="."]
+position = Vector3(0.27, 1.4, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m5")
+[node name="Flame6" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.5, 0)
+rotation = Vector3(0, 0, 0.15)
+mesh = SubResource("m6")
+[node name="FlameCore7" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.38, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m7")

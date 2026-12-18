@@ -9,6 +9,7 @@ const MAX_NICKNAME_HEIGHT := 8.0
 var chat_visible := false
 var inventory_visible := false
 var player_list_visible := false
+var littlegod_session: Node
 
 var _player_nickname_heights: Dictionary = {}
 var _nickname_heights_requested := false
@@ -24,6 +25,10 @@ var _nickname_height_requesters: Dictionary = {}
 
 func _ready():
 	after_ready()
+	littlegod_session=Node.new()
+	littlegod_session.name="LittleGodSession"
+	littlegod_session.set_script(load("res://scripts/littlegod/session.gd"))
+	add_child(littlegod_session)
 
 	var arguments := OS.get_cmdline_user_args()
 	var joining: bool = false
@@ -53,6 +58,9 @@ func _ready():
 	Network.connect("player_connected", Callable(self, "_on_player_connected"))
 	multiplayer.peer_disconnected.connect(_remove_player)
 	_update_mouse_mode()
+	# Hosting can emit the local player before the scene attaches its listener.
+	for id in Network.players:
+		_on_player_connected(id,Network.players[id])
 	if joining or "--host" in arguments:call_deferred("_launch_session",arguments)
 
 func _launch_session(arguments: PackedStringArray) -> void:
@@ -124,6 +132,8 @@ func _reset_session_ui() -> void:
 
 func _on_player_connected(peer_id, player_info):
 	var player = _add_player(peer_id, player_info)
+	if littlegod_session:
+		littlegod_session.register(int(peer_id),player_info)
 	if multiplayer.is_server() and player:
 		player.call_deferred("_sync_inventory_to_owner")
 	if multiplayer.is_server():
@@ -217,6 +227,13 @@ func is_chat_visible() -> bool:
 
 
 func _input(event):
+	if littlegod_session and not main_menu.is_menu_visible() and multiplayer.has_multiplayer_peer():
+		if event is InputEventKey and event.pressed:
+			var key_map={KEY_I:"inventory",KEY_K:"skills",KEY_J:"quests",KEY_H:"home",KEY_M:"regions"}
+			if key_map.has(event.keycode):
+				littlegod_session.hud._on_page(key_map[event.keycode])
+				get_viewport().set_input_as_handled()
+				return
 	if event.is_action_pressed("pause"):
 		_handle_pause_action()
 		get_viewport().set_input_as_handled()
@@ -271,6 +288,8 @@ func _broadcast_chat_message(sender_id: int, message_text: String):
 @rpc("authority", "call_local", "reliable")
 func show_chat_message(nick: String, msg: String):
 	multiplayer_chat.add_message(nick, msg)
+	if littlegod_session and littlegod_session.hud:
+		littlegod_session.hud.add_message(nick,msg)
 
 
 func _sanitize_chat_message(message_text: String) -> String:
@@ -485,7 +504,7 @@ func _debug_add_item():
 	var local_player = _get_local_player()
 	if local_player:
 		var test_items: Array[String] = []
-		for item_id in ItemDatabase.get_all_items():
+		for item_id in (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_all_items():
 			test_items.append(str(item_id))
 		if test_items.is_empty():
 			return

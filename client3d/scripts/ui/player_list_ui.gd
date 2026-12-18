@@ -107,3 +107,4 @@ func _apply_panel_scale() -> void:
 
 func _escape_bbcode(text: String) -> String:
 	return text.replace("[", "[lb]")
+

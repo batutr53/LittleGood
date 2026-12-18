@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/combat_3d_preview_launcher.gd" id="launcher"]
+[ext_resource type="PackedScene" path="res://scenes/main.tscn" id="game"]
+[node name="Combat3DPreview" type="Node"]
+script = ExtResource("launcher")
+[node name="Game" parent="." instance=ExtResource("game")]
+is_test_session = true
+combat_3d_preview = true
+save_path = "user://combat-3d-preview-private.json"

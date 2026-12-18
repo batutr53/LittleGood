@@ -4838,10 +4838,12 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 
 script = ExtResource("4_ygggd")
 _spring_arm = NodePath("SpringArm3D")
 _first_person_anchor = NodePath("../GodotRobot3D/FirstPersonCameraSource/FirstPersonCameraAnchor")
+third_person_distance = 4.25
+third_person_height = 1.8
 
 [node name="SpringArm3D" type="SpringArm3D" parent="SpringArmOffset" unique_id=1915471732]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
-spring_length = 5.0
+transform = Transform3D(1, 0, 0, 0, 0.984808, 0.173648, 0, -0.173648, 0.984808, 0, 2, 0)
+spring_length = 4.25
 
 [node name="Camera3D" type="Camera3D" parent="SpringArmOffset/SpringArm3D" unique_id=1087327110]
 current = true

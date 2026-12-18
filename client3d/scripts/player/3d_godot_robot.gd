@@ -40,3 +40,4 @@ func play_animation_state(state: StringName, restart: bool = false) -> void:
 		return
 	_current_state = state
 	animation_player.play(state)
+

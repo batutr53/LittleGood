@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "main_01",
+    "level": 1,
+    "chapter": 1,
+    "title": [
+      "Awakening",
+      "Uyanış"
+    ],
+    "description": [
+      "Meet your first settlers, then gather six wood from a living forest.",
+      "İlk yerleşimcilerle tanış; ardından yaşayan ormandan altı odun topla."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [],
+    "objectives": [
+      {
+        "kind": "event",
+        "key": "observe_settlement",
+        "target": 1,
+        "text": [
+          "Meet the settlers",
+          "Yerleşimcilerle tanış"
+        ],
+        "navigate": "settlers"
+      },
+      {
+        "kind": "event",
+        "key": "gather_wood",
+        "target": 6,
+        "text": [
+          "Gather wood",
+          "Odun topla"
+        ],
+        "navigate": "gather_wood"
+      }
+    ],
+    "rewards": {
+      "xp": 40,
+      "wood": 12,
+      "gold": 3
+    },
+    "next": "main_02"
+  },
+  {
+    "id": "main_02",
+    "level": 2,
+    "chapter": 1,
+    "title": [
+      "A Place to Live",
+      "Yaşanacak Bir Yer"
+    ],
+    "description": [
+      "Build a camp and give a citizen a real job. Leave someone free to build.",
+      "Bir kamp kur ve bir sakine gerçek bir iş ver. İnşaat için birini boşta bırak."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_01"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "lumber",
+        "target": 1,
+        "text": [
+          "Finish a Lumber Camp",
+          "Oduncu Kampını tamamla"
+        ],
+        "navigate": "build_lumber"
+      },
+      {
+        "kind": "event",
+        "key": "produce_wood",
+        "target": 4,
+        "text": [
+          "Produce wood with a lumberjack",
+          "Oduncuyla odun üret"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 80,
+      "wood": 10,
+      "stone": 4
+    },
+    "next": "main_03"
+  },
+  {
+    "id": "main_03",
+    "level": 3,
+    "chapter": 1,
+    "title": [
+      "Seeds of Civilization",
+      "Uygarlığın Tohumları"
+    ],
+    "description": [
+      "A farmer turns wet soil and local growth into food for your people.",
+      "Çiftçi, nemli toprağı ve yerel bereketi halkın için besine dönüştürür."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_02"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "farm",
+        "target": 1,
+        "text": [
+          "Finish a farm",
+          "Bir çiftlik tamamla"
+        ],
+        "navigate": "build_farm"
+      },
+      {
+        "kind": "event",
+        "key": "produce_food",
+        "target": 6,
+        "text": [
+          "Harvest food with a farmer",
+          "Çiftçiyle besin hasat et"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 120,
+      "wood": 12,
+      "stone": 4,
+      "gold": 3
+    },
+    "next": "main_04"
+  },
+  {
+    "id": "main_04",
+    "level": 4,
+    "chapter": 1,
+    "title": [
+      "The First Workers",
+      "İlk İşçiler"
+    ],
+    "description": [
+      "Welcome another paid citizen and give your growing settlement room.",
+      "Ücretli bir sakini işe al ve büyüyen yerleşimine yer aç."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_03"
+    ],
+    "objectives": [
+      {
+        "kind": "event",
+        "key": "recruit",
+        "target": 1,
+        "text": [
+          "Recruit a paid citizen",
+          "Ücretli bir sakin işe al"
+        ],
+        "navigate": "workers"
+      },
+      {
+        "kind": "building",
+        "key": "house",
+        "target": 1,
+        "text": [
+          "Build a Hearth House",
+          "Bir Ocak Evi kur"
+        ],
+        "navigate": "build_house"
+      }
+    ],
+    "rewards": {
+      "xp": 160,
+      "wood": 12,
+      "stone": 4,
+      "gold": 3
+    },
+    "next": "main_05"
+  },
+  {
+    "id": "main_05",
+    "level": 5,
+    "chapter": 1,
+    "title": [
+      "Birth of a Village",
+      "Bir Köyün Doğuşu"
+    ],
+    "description": [
+      "Raise a council hall. Six people, homes, working food and timber make a village.",
+      "Meclis konağını kur. Altı sakin, evler, çalışan çiftlik ve kamp bir köy oluşturur."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_04"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "townhall",
+        "target": 1,
+        "text": [
+          "Finish the Council Hall",
+          "Meclis Konağını tamamla"
+        ],
+        "navigate": "build_townhall"
+      },
+      {
+        "kind": "tier",
+        "key": "village",
+        "target": 2,
+        "text": [
+          "Reach development tier 2",
+          "Gelişim aşaması 2 ol"
+        ],
+        "navigate": "kingdom"
+      }
+    ],
+    "rewards": {
+      "xp": 200,
+      "wood": 20,
+      "stone": 8,
+      "gold": 5
+    },
+    "next": "main_06"
+  },
+  {
+    "id": "main_06",
+    "level": 6,
+    "chapter": 2,
+    "title": [
+      "Stone for Tomorrow",
+      "Yarın İçin Taş"
+    ],
+    "description": [
+      "Raise a quarry on rocky land and give a citizen a stonecutting job.",
+      "Kayalık arazide ocak kur; bir sakine taşçılık işi ver."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_05"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "quarry",
+        "target": 1,
+        "text": [
+          "Finish a quarry",
+          "Taş ocağını tamamla"
+        ],
+        "navigate": "build_quarry"
+      },
+      {
+        "kind": "event",
+        "key": "produce_stone",
+        "target": 6,
+        "text": [
+          "Produce stone with a stonecutter",
+          "Taşçıyla taş üret"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 240,
+      "wood": 12,
+      "stone": 8,
+      "gold": 3
+    },
+    "next": "main_07"
+  },
+  {
+    "id": "main_07",
+    "level": 7,
+    "chapter": 2,
+    "title": [
+      "Beneath the Mountain",
+      "Dağın Altında"
+    ],
+    "description": [
+      "Your miners find iron ore in the mountain. Save it for smelting.",
+      "Madencilerin dağda demir cevheri bulur. Döküm için biriktir."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_06"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "mine",
+        "target": 1,
+        "text": [
+          "Finish an iron mine",
+          "Demir madenini tamamla"
+        ],
+        "navigate": "build_mine"
+      },
+      {
+        "kind": "event",
+        "key": "produce_ore",
+        "target": 12,
+        "text": [
+          "Extract ore",
+          "Cevher çıkar"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 280,
+      "wood": 12,
+      "stone": 8,
+      "gold": 3
+    },
+    "next": "main_08"
+  },
+  {
+    "id": "main_08",
+    "level": 8,
+    "chapter": 2,
+    "title": [
+      "The First Ember",
+      "İlk Kor"
+    ],
+    "description": [
+      "Wood fuels the furnace; ore becomes iron. Every bar has real inputs.",
+      "Odun fırını besler; cevher demire dönüşür. Her külçe gerçek malzeme tüketir."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_07"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "furnace",
+        "target": 1,
+        "text": [
+          "Finish a furnace",
+          "Fırını tamamla"
+        ],
+        "navigate": "build_furnace"
+      },
+      {
+        "kind": "event",
+        "key": "produce_iron",
+        "target": 6,
+        "text": [
+          "Smelt iron",
+          "Demir dök"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 320,
+      "wood": 12,
+      "stone": 8,
+      "gold": 3
+    },
+    "next": "main_09"
+  },
+  {
+    "id": "main_09",
+    "level": 9,
+    "chapter": 2,
+    "title": [
+      "Hands of the Smith",
+      "Demircinin Elleri"
+    ],
+    "description": [
+      "Build a forge. Give a smith a job, then craft an axe and a pick.",
+      "Demirci kur. Bir demirci ata; sonra balta ve kazma üret."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_08"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "forge",
+        "target": 1,
+        "text": [
+          "Finish a forge",
+          "Demirciyi tamamla"
+        ],
+        "navigate": "build_forge"
+      },
+      {
+        "kind": "event",
+        "key": "craft_forest_axe",
+        "target": 1,
+        "text": [
+          "Craft a Forester’s Axe",
+          "Ormancı Baltası üret"
+        ],
+        "navigate": "workshop"
+      },
+      {
+        "kind": "event",
+        "key": "craft_iron_pick",
+        "target": 1,
+        "text": [
+          "Craft an Iron Pick",
+          "Demir Kazma üret"
+        ],
+        "navigate": "workshop"
+      }
+    ],
+    "rewards": {
+      "xp": 360,
+      "wood": 12,
+      "stone": 8,
+      "gold": 3
+    },
+    "next": "main_10"
+  },
+  {
+    "id": "main_10",
+    "level": 10,
+    "chapter": 2,
+    "title": [
+      "Tools of a New Age",
+      "Yeni Çağın Aletleri"
+    ],
+    "description": [
+      "Equip your citizens. Watch their real work benefit from the tools you made.",
+      "Sakinlerine alet kuşandır. Ürettiklerinin gerçek işleri hızlandırmasını izle."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_09"
+    ],
+    "objectives": [
+      {
+        "kind": "equipment",
+        "key": "tools",
+        "target": 2,
+        "text": [
+          "Equip two citizens",
+          "İki sakine alet kuşandır"
+        ],
+        "navigate": "inventory"
+      },
+      {
+        "kind": "event",
+        "key": "tool_work",
+        "target": 6,
+        "text": [
+          "Work productively with equipped tools",
+          "Kuşanılmış aletlerle verimli çalış"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 400,
+      "wood": 12,
+      "stone": 8,
+      "gold": 3
+    },
+    "next": "main_11"
+  },
+  {
+    "id": "main_11",
+    "level": 11,
+    "chapter": 3,
+    "title": [
+      "The Chosen Champion",
+      "Seçilmiş Şampiyon"
+    ],
+    "description": [
+      "Arin asks a brave citizen to follow the forest trail. Name your Warrior and forge a sword.",
+      "Arin, cesur bir yurttaştan orman izini takip etmesini ister. Savaşçını adlandır ve bir kılıç döv."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_10"
+    ],
+    "objectives": [
+      {
+        "kind": "adventure",
+        "key": "hero_armed",
+        "target": 1,
+        "text": [
+          "Recruit and arm your Warrior",
+          "Savaşçını çağır ve silah kuşandır"
+        ],
+        "navigate": "hero"
+      }
+    ],
+    "rewards": {
+      "xp": 440,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_12"
+  },
+  {
+    "id": "main_12",
+    "level": 12,
+    "chapter": 3,
+    "title": [
+      "Beyond the Border",
+      "Sınırın Ötesinde"
+    ],
+    "description": [
+      "Wildwood remembers an older kingdom. Find the Sunstone landmark and return to tell Arin.",
+      "Yabanorman eski bir krallığı hatırlar. Güneştaşı anıtını bul ve Arin’e anlatmak için dön."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_11"
+    ],
+    "objectives": [
+      {
+        "kind": "adventure",
+        "key": "landmark",
+        "target": 1,
+        "text": [
+          "Discover the Sunstone",
+          "Güneştaşını keşfet"
+        ],
+        "navigate": "wildwood"
+      },
+      {
+        "kind": "adventure",
+        "key": "returned",
+        "target": 1,
+        "text": [
+          "Return to your kingdom",
+          "Krallığına dön"
+        ],
+        "navigate": "wildwood"
+      }
+    ],
+    "rewards": {
+      "xp": 480,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_13"
+  },
+  {
+    "id": "main_13",
+    "level": 13,
+    "chapter": 3,
+    "title": [
+      "The First Hunt",
+      "İlk Av"
+    ],
+    "description": [
+      "The forest is hurting. Defeat its hostile beasts, bring back their materials, and learn to heal.",
+      "Orman acı çekiyor. Düşman yaratıkları yen, malzemelerini geri getir ve iyileşmeyi öğren."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_12"
+    ],
+    "objectives": [
+      {
+        "kind": "adventure",
+        "key": "kills",
+        "target": 3,
+        "text": [
+          "Defeat three hostile creatures",
+          "Üç düşman yaratığı yen"
+        ],
+        "navigate": "wildwood"
+      },
+      {
+        "kind": "adventure",
+        "key": "banked",
+        "target": 3,
+        "text": [
+          "Bring three loot pickups home",
+          "Üç ganimet alımını eve getir"
+        ],
+        "navigate": "wildwood"
+      },
+      {
+        "kind": "adventure",
+        "key": "healed",
+        "target": 1,
+        "text": [
+          "Use a healing herb or potion",
+          "Şifalı bitki veya iksir kullan"
+        ],
+        "navigate": "wildwood"
+      }
+    ],
+    "rewards": {
+      "xp": 520,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_14"
+  },
+  {
+    "id": "main_14",
+    "level": 14,
+    "chapter": 3,
+    "title": [
+      "The Blacksmith’s Secret",
+      "Demircinin Sırrı"
+    ],
+    "description": [
+      "Thornhide can bind a sharper iron edge. Craft and equip the Thornhide Blade before facing its source.",
+      "Dikenderi demirin keskinliğini bağlar. Kaynağıyla yüzleşmeden Dikenderi Kılıcı üret ve kuşan."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_13"
+    ],
+    "objectives": [
+      {
+        "kind": "adventure",
+        "key": "combat_upgrade",
+        "target": 1,
+        "text": [
+          "Craft and equip a Thornhide Blade",
+          "Dikenderi Kılıcı üret ve kuşan"
+        ],
+        "navigate": "hero"
+      }
+    ],
+    "rewards": {
+      "xp": 560,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_15"
+  },
+  {
+    "id": "main_15",
+    "level": 15,
+    "chapter": 3,
+    "title": [
+      "Guardian of the Forest",
+      "Ormanın Muhafızı"
+    ],
+    "description": [
+      "Thornheart guards the broken grove. Read its warnings, dodge its roots, and bring peace to Wildwood.",
+      "Dikenyürek kırık koruluğu korur. Uyarıları oku, köklerinden kaç ve Yabanorman’a huzur getir."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_14"
+    ],
+    "objectives": [
+      {
+        "kind": "adventure",
+        "key": "boss",
+        "target": 1,
+        "text": [
+          "Defeat Thornheart",
+          "Dikenyürek’i yen"
+        ],
+        "navigate": "wildwood"
+      },
+      {
+        "kind": "adventure",
+        "key": "heart_returned",
+        "target": 1,
+        "text": [
+          "Return with the guardian’s reward",
+          "Muhafızın ödülüyle dön"
+        ],
+        "navigate": "wildwood"
+      }
+    ],
+    "rewards": {
+      "xp": 600,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": ""
+  },
+  {
+    "id": "main_16",
+    "level": 16,
+    "chapter": 4,
+    "title": [
+      "A Beacon at the Border",
+      "Sınırda Bir İşaret"
+    ],
+    "description": [
+      "Build a barracks and appoint an instructor.",
+      "Kışla kur ve bir eğitmen ata."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_15"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "barracks",
+        "target": 1,
+        "text": [
+          "Build a barracks",
+          "Kışla inşa et"
+        ],
+        "navigate": "build_barracks"
+      },
+      {
+        "kind": "military",
+        "key": "instructor",
+        "target": 1,
+        "text": [
+          "Assign an instructor",
+          "Eğitmen ata"
+        ],
+        "navigate": "workers"
+      }
+    ],
+    "rewards": {
+      "xp": 640,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_17"
+  },
+  {
+    "id": "main_17",
+    "level": 17,
+    "chapter": 4,
+    "title": [
+      "The First Company",
+      "İlk Birlik"
+    ],
+    "description": [
+      "Forge three kits, recruit free citizens and train your company.",
+      "Üç takım döv, boşta sakinler al ve birliğini eğit."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_16"
+    ],
+    "objectives": [
+      {
+        "kind": "military",
+        "key": "trained",
+        "target": 3,
+        "text": [
+          "Train three soldiers",
+          "Üç asker eğit"
+        ],
+        "navigate": "army"
+      }
+    ],
+    "rewards": {
+      "xp": 680,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_18"
+  },
+  {
+    "id": "main_18",
+    "level": 18,
+    "chapter": 4,
+    "title": [
+      "Walls and Resolve",
+      "Duvarlar ve Kararlılık"
+    ],
+    "description": [
+      "Prepare the village and choose a formation.",
+      "Köyü hazırla ve bir düzen seç."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_17"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "watchtower",
+        "target": 1,
+        "text": [
+          "Build a watchtower",
+          "Gözetleme kulesi kur"
+        ],
+        "navigate": "build_watchtower"
+      },
+      {
+        "kind": "building",
+        "key": "wall",
+        "target": 1,
+        "text": [
+          "Build a palisade gate",
+          "Çit kapısı kur"
+        ],
+        "navigate": "build_wall"
+      },
+      {
+        "kind": "military",
+        "key": "formation",
+        "target": 1,
+        "text": [
+          "Choose a formation",
+          "Savaş düzeni seç"
+        ],
+        "navigate": "army"
+      }
+    ],
+    "rewards": {
+      "xp": 720,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_19"
+  },
+  {
+    "id": "main_19",
+    "level": 19,
+    "chapter": 4,
+    "title": [
+      "Hold the Hearth",
+      "Ocağı Savun"
+    ],
+    "description": [
+      "Repel the raiders. Your defenses protect the company. Return to report.",
+      "Baskıncıları püskürt. Savunmaların birliği korur. Rapor vermek için dön."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_18"
+    ],
+    "objectives": [
+      {
+        "kind": "military",
+        "key": "raid",
+        "target": 1,
+        "text": [
+          "Win the village defense",
+          "Köy savunmasını kazan"
+        ],
+        "navigate": "army"
+      },
+      {
+        "kind": "military",
+        "key": "raid_returned",
+        "target": 1,
+        "text": [
+          "Return from the defense",
+          "Savunmadan dön"
+        ],
+        "navigate": "army"
+      }
+    ],
+    "rewards": {
+      "xp": 760,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": "main_20"
+  },
+  {
+    "id": "main_20",
+    "level": 20,
+    "chapter": 4,
+    "title": [
+      "The Border Captain",
+      "Sınır Komutanı"
+    ],
+    "description": [
+      "Lead your company around the camp barricade and defeat its captain.",
+      "Birliğini kamp barikatından geçir ve komutanı yen."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_19"
+    ],
+    "objectives": [
+      {
+        "kind": "military",
+        "key": "camp",
+        "target": 1,
+        "text": [
+          "Defeat the camp captain",
+          "Kamp komutanını yen"
+        ],
+        "navigate": "army"
+      },
+      {
+        "kind": "military",
+        "key": "camp_returned",
+        "target": 1,
+        "text": [
+          "Bring the company home",
+          "Birliği eve getir"
+        ],
+        "navigate": "army"
+      }
+    ],
+    "rewards": {
+      "xp": 800,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": ""
+  },
+  {
+    "id": "main_21",
+    "level": 21,
+    "chapter": 5,
+    "title": [
+      "The First Trade Road",
+      "İlk Ticaret Yolu"
+    ],
+    "description": [
+      "A road joins your kingdom to distant traders. Build a market, compare prices, and bring an actual caravan home.",
+      "Bir yol krallığını uzak tüccarlara bağlar. Pazar kur, fiyatları karşılaştır ve gerçek kervanı eve getir."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_20"
+    ],
+    "objectives": [
+      {
+        "kind": "building",
+        "key": "marketplace",
+        "target": 1,
+        "text": [
+          "Build a marketplace",
+          "Pazaryeri inşa et"
+        ],
+        "navigate": "build_marketplace"
+      },
+      {
+        "kind": "trade",
+        "key": "merchant",
+        "target": 1,
+        "text": [
+          "Assign a merchant",
+          "Tüccar ata"
+        ],
+        "navigate": "workers"
+      },
+      {
+        "kind": "trade",
+        "key": "prices",
+        "target": 1,
+        "text": [
+          "Inspect regional prices",
+          "Bölgesel fiyatları incele"
+        ],
+        "navigate": "trade"
+      },
+      {
+        "kind": "trade",
+        "key": "delivered",
+        "target": 1,
+        "text": [
+          "Collect a returned delivery",
+          "Dönen teslimatı al"
+        ],
+        "navigate": "trade"
+      }
+    ],
+    "rewards": {
+      "xp": 840,
+      "wood": 8,
+      "stone": 4,
+      "gold": 4
+    },
+    "next": ""
+  },
+  {
+    "id": "main_22",
+    "level": 22,
+    "chapter": 5,
+    "title": [
+      "The Ashen Desert",
+      "Kül Çölü"
+    ],
+    "description": [
+      "The mine points beyond the hills. Find the oasis, face the desert and bring a crystal home to Arin.",
+      "Maden, tepelerin ötesini gösteriyor. Vahayı bul, çölle yüzleş ve Arin’e bir kristal getir."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_21"
+    ],
+    "objectives": [
+      {
+        "kind": "desert",
+        "key": "entered",
+        "target": 1,
+        "text": [
+          "Enter the Ashen Desert",
+          "Kül Çölü’ne gir"
+        ],
+        "navigate": "desert"
+      },
+      {
+        "kind": "desert",
+        "key": "oasis",
+        "target": 1,
+        "text": [
+          "Discover the oasis",
+          "Vahayı keşfet"
+        ],
+        "navigate": "desert"
+      },
+      {
+        "kind": "desert",
+        "key": "kill",
+        "target": 1,
+        "text": [
+          "Defeat a desert enemy",
+          "Çöl düşmanını yen"
+        ],
+        "navigate": "desert"
+      },
+      {
+        "kind": "desert",
+        "key": "picked",
+        "target": 1,
+        "text": [
+          "Collect a regional crystal",
+          "Bölgeden kristal topla"
+        ],
+        "navigate": "desert"
+      },
+      {
+        "kind": "desert",
+        "key": "returned",
+        "target": 1,
+        "text": [
+          "Return safely with expedition proof",
+          "Sefer kanıtıyla güvenle dön"
+        ],
+        "navigate": "desert"
+      },
+      {
+        "kind": "desert",
+        "key": "registered",
+        "target": 1,
+        "text": [
+          "Register one real crystal at home",
+          "Evde gerçek bir kristali kaydet"
+        ],
+        "navigate": "desert_register"
+      }
+    ],
+    "rewards": {
+      "xp": 880,
+      "gold": 4,
+      "wood": 4,
+      "stone": 4
+    },
+    "next": ""
+  },
+  {
+    "id": "main_23",
+    "level": 23,
+    "chapter": 5,
+    "title": [
+      "Relics of the Ancients",
+      "Kadimlerin Yadigârları"
+    ],
+    "description": [
+      "Beneath the desert, sun and stone remember. Follow the symbols, face the Warden and bring its knowledge home.",
+      "Çölün altında güneş ve taş hatırlıyor. Simgeleri izle, Muhafızla yüzleş ve bilgisini eve getir."
+    ],
+    "tracking": "realm_lifetime",
+    "prerequisites": [
+      "main_22"
+    ],
+    "objectives": [
+      {
+        "kind": "sanctuary",
+        "key": "inscription",
+        "target": 1,
+        "text": [
+          "Read the Sunforged inscription",
+          "Güneşdövme yazıtını oku"
+        ],
+        "navigate": "sanctuary"
+      },
+      {
+        "kind": "sanctuary",
+        "key": "mechanism",
+        "target": 1,
+        "text": [
+          "Open both ancient mechanisms",
+          "İki kadim mekanizmayı aç"
+        ],
+        "navigate": "sanctuary"
+      },
+      {
+        "kind": "sanctuary",
+        "key": "warden",
+        "target": 1,
+        "text": [
+          "Defeat the Sunward Warden",
+          "Güneş Muhafızı’nı yen"
+        ],
+        "navigate": "sanctuary"
+      },
+      {
+        "kind": "sanctuary",
+        "key": "relic",
+        "target": 1,
+        "text": [
+          "Recover the unique Sun Relic",
+          "Eşsiz Güneş Yadigârı’nı al"
+        ],
+        "navigate": "sanctuary"
+      },
+      {
+        "kind": "sanctuary",
+        "key": "returned",
+        "target": 1,
+        "text": [
+          "Return safely with the relic",
+          "Yadigârla güvenle dön"
+        ],
+        "navigate": "ancients"
+      },
+      {
+        "kind": "sanctuary",
+        "key": "researched",
+        "target": 1,
+        "text": [
+          "Inspect the relic at home",
+          "Yadigârı evde incele"
+        ],
+        "navigate": "ancients"
+      },
+      {
+        "kind": "sanctuary",
+        "key": "equipped",
+        "target": 1,
+        "text": [
+          "Forge and equip an ancient upgrade",
+          "Kadim donanım üret ve kuşan"
+        ],
+        "navigate": "workshop"
+      }
+    ],
+    "rewards": {
+      "xp": 920,
+      "gold": 4,
+      "wood": 4,
+      "stone": 4
+    },
+    "next": ""
+  }
+]

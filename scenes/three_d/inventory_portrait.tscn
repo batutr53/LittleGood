@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://scripts/inventory_3d_portrait.gd" id="portrait"]
+[ext_resource type="Script" path="res://scripts/modular_3d_actor.gd" id="actor"]
+[sub_resource type="Environment" id="environment"]
+background_mode = 1
+background_color = Color(0.055, 0.07, 0.085, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.65, 0.74, 0.85, 1)
+ambient_light_energy = 0.6
+[node name="Inventory3DPortrait" type="SubViewportContainer"]
+mouse_filter = 2
+stretch = true
+script = ExtResource("portrait")
+[node name="Viewport" type="SubViewport" parent="."]
+own_world_3d = true
+size = Vector2i(410, 320)
+render_target_update_mode = 4
+[node name="Stage" type="Node3D" parent="Viewport"]
+[node name="Environment" type="WorldEnvironment" parent="Viewport/Stage"]
+environment = SubResource("environment")
+[node name="Light" type="DirectionalLight3D" parent="Viewport/Stage"]
+rotation_degrees = Vector3(-35, -25, 0)
+light_energy = 1.4
+[node name="Actor" type="Node3D" parent="Viewport/Stage"]
+rotation_degrees = Vector3(0, -14, 0)
+script = ExtResource("actor")
+[node name="Camera" type="Camera3D" parent="Viewport/Stage"]
+position = Vector3(0, 0.87, 3.0)
+fov = 36.0
+current = true

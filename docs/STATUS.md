@@ -1,3 +1,11 @@
+## 3D template gameplay bridge — 30 October 2026
+
+The new 3D client now connects more legacy LittleGod systems to server-owned state without removing the original 2D project. In this checkpoint the expedition HUD uses compact icon actions with tooltips, the 3D camera is closer and angled down more clearly, and the settlement has selectable/movable building models, animated creature workers, gathering and collect markers. Quest objective/claim information and all three assigned skill slots are surfaced. Enemy selection, telegraph, combat/XP feedback and loot markers are tied to current simulation state.
+
+Validation: loopback server + two clients passed **54/54 network checks (27 per client)**; Godot 4.7.2 headless import succeeded. The live 1280×720 desktop window was inspected and the action bar fit was corrected and rechecked. Real gameplay capture: `D:/LittleGod/docs/screenshots/three-d/littlegod-3d-gameplay-2026-10-30.png`. No Android APK was built in this checkpoint, no physical Android test was performed, and no client save/load or authenticated durable account persistence was validated. The 3D conversion remains partial: original 2D gameplay and assets are retained; not all maps/classes/items/animations/quests are represented in the 3D client.
+
+Details: [3D gameplay report](LITTLEGOD_3D_GAMEPLAY_REPORT.md), [template intake](3D_TEMPLATE_INTAKE.md). Runtime: `D:/LittleGod/tools/godot/Godot_v4.7.2-stable_win64.exe`; project: `D:/LittleGod/client3d/project.godot`; launch: `D:/LittleGod/Launch LittleGod 3D.cmd`; tests: `D:/LittleGod/devtools/test_template_network.py`; report: `D:/LittleGod/builds/template-tests/report.json`.
+
 # LittleGod — RPG interface checkpoint / E3 gameplay baseline
 
 ## Sade arayüz — 29 Ekim 2026
@@ -212,10 +220,10 @@ Kullanıcının yeni talimatıyla devmoreir4/godot-3d-multiplayer-template indir
 ve `client3d/project.godot` çalışan yeni temel olarak kuruldu. Upstream
 51b2614fbd92e4c79a3353832256d41d79a6cf4a, lisanslar ve gerçek assetler korundu.
 Ana `Launch LittleGod.cmd` artık bu şablonu açar; eski şehir/kayıtlar
-`Launch LittleGod Legacy City.cmd` ile korunur. Yeni temel iki gerçek istemciyle
-26/26 ağ/çanta/ekipman/sohbet ve grafik sahnede 9/9 input/menü kontrolünü geçti.
+`Launch LittleGod Legacy City.cmd` ile korunur. İlk alım testinde iki gerçek
+istemciyle 26 ağ kontrolü ve grafik sahnede 9 input/menü kontrolü geçti.
 İki istemcinin ayrılmasındaki ENet kanal yarışı düzeltildi; tekrar sunucu logunda hata yok.
-Gerçek oynanış ve çanta görüntüleri `docs/screenshots/three-d/template-*.png`.
+Bu önceki screenshotlar LittleGod oyun katmanından önceki şablon görüntüleridir.
 
 Şablon henüz tam MMORPG değildir: saldırı görsel; hasar, mob/boss AI,
 görev/XP, şehir ve mevcut hesap servisi henüz yeni istemciye taşınmadı.
@@ -223,3 +231,27 @@ Mobil dokunmatik adaptasyon ve bu şablonun APK'sı henüz yok. Yeni canlı sunu
 yayını yapılmadı. Ayrıntılı rapor: [3D_TEMPLATE_INTAKE.md](3D_TEMPLATE_INTAKE.md).
 Önceki Meshy/3D prototip çalışmaları ve inceleme APK'sı parent projede korunuyor;
 yeni şablon APK'sı ile karıştırılmamalı.
+
+## 3D multiplayer LittleGod oyun katmanı — 29 Ekim 2026
+
+`client3d/scripts/littlegod/` içinde eski LittleGod sefer, kahraman, ekipman,
+üs/işçi/üretim kuralları yeni 3D istemciye bağlandı. Bölge koordinatları 3D
+zemin/engel yerleşiminde gösteriliyor; Warrior profili, düşman HP'si, sefer
+kontrolleri ve mevcut ENet istemci akışı birlikte çalışıyor. HUD çanta, stat
+önizleme/onay, görev özeti, bölgeler, hedef HP, üs çalışanları ve bina ürün
+toplama akışını sunuyor. Mobil sol joystick ve modal açıkken hareket kilidi
+eklendi. Geçersiz bina hücresi için sunucu uygun boş hücre arıyor. Ayrıntı ve
+sınırlar: [3D_TEMPLATE_INTAKE.md](3D_TEMPLATE_INTAKE.md).
+
+Doğrulama: Godot 4.7.2 headless import/başlangıç başarılı; `python
+devtools/test_template_network.py` iki gerçek Godot istemcisiyle 46/46 kontrolü
+geçti, server error listesi boş. Son rapor `builds/template-tests/report.json`.
+Computer Use bu oturumda Escape ile kullanıcı tarafından durdurulduğu için
+bu turda yeni canlı görüntü denetimi yapılamadı. Önceki şablon screenshotları
+LittleGod entegrasyonunun yeni HUD görüntüsü olarak sunulmamalıdır.
+
+Kalan önemli işler: online hesap ve kalıcı kayıt servisi, yeni istemcinin APK
+paketlemesi/Android ölçümü, tüm sınıf ve mobların son rigli modelleri, gerçek
+3D şehir etkileşimi, seçilebilir görev/beceri akışları ve uzak sunucuda test.
+Yeni Android APK, uzak sunucu dağıtımı veya fiziksel cihaz doğrulaması bu
+turda yapılmadı.

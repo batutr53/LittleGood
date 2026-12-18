@@ -125,6 +125,12 @@ static func step(w: Dictionary,input: Dictionary,mover: Callable=Callable()) -> 
 				if int(attack_context.range)>105:feedback[-1].fromx=r.x;feedback[-1].fromy=r.y;feedback[-1].ranged=true
 				if e.hp==0:defeat_enemy(w,e);feedback.append("boss" if e.kind=="thornheart" else "kill")
 				if int(attack_context.range)>105 and not heavy and not attack_context.area:break
+	if not input.get("_skip_enemy_ai",false):feedback.append_array(enemy_phase(w,mover))
+	return feedback
+static func enemy_phase(w: Dictionary,mover: Callable=Callable()) -> Array:
+	# Reused by the 3D server: player commands tick separately, shared enemies
+	# advance once, targeting the nearest living participant in their room.
+	var r=w.kingdom.adventure.run;var p=Vector2(r.x,r.y);var feedback=[]
 	for e in r.enemies:
 		if e.hp<=0:continue
 		if e.kind in load("res://scripts/sanctuary.gd").KINDS:feedback.append_array(load("res://scripts/sanctuary.gd").enemy_step(w,e,mover));continue

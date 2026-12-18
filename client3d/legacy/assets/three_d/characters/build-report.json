@@ -1,0 +1,98 @@
+{
+  "warrior": {
+    "source": "warrior_heavy_source.glb",
+    "triangles": 125650,
+    "parts": 5,
+    "bones": 57,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ]
+  },
+  "warrior_light": {
+    "source": "warrior_source.glb",
+    "triangles": 163408,
+    "parts": 5,
+    "bones": 57,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ]
+  },
+  "priest": {
+    "source": "priest_source.glb",
+    "triangles": 193780,
+    "parts": 5,
+    "bones": 57,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ]
+  },
+  "mage": {
+    "source": "mage_source.glb",
+    "triangles": 132448,
+    "parts": 5,
+    "bones": 57,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ]
+  },
+  "rogue": {
+    "source": "rogue_source.glb",
+    "triangles": 209694,
+    "parts": 5,
+    "bones": 57,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ]
+  },
+  "golem": {
+    "source": "golem_source.glb",
+    "triangles": 153426,
+    "parts": 5,
+    "bones": 57,
+    "clips": [
+      "Running",
+      "Walking",
+      "Idle",
+      "Attack",
+      "Cast",
+      "Dodge",
+      "Hit",
+      "Death"
+    ]
+  }
+}

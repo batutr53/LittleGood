@@ -12,6 +12,41 @@ func run():
 		if network.players.size()==2 and level.players_container.get_child_count()==2:break
 	checks.two_peers=network.players.size()==2
 	checks.two_models=level.players_container.get_child_count()==2
+	var session=level.littlegod_session
+	while session.private_view.is_empty() and Time.get_ticks_msec()<deadline:await process_frame
+	checks.littlegod_world=session.private_view.has("kingdom") and session.private_view.has("cells")
+	checks.littlegod_hero=not session.private_view.get("kingdom",{}).get("adventure",{}).get("hero",{}).is_empty()
+	checks.littlegod_expedition=session.private_view.get("kingdom",{}).get("adventure",{}).get("run",{}).get("active",false)
+	checks.littlegod_class=session.private_view.get("kingdom",{}).get("adventure",{}).get("hero",{}).get("class","")==("warrior" if network.player_info.get("skin",0)==Character.SkinColor.BLUE else "rogue")
+	var active_enemies=session.private_view.kingdom.adventure.run.get("enemies",[]);var first_enemy=active_enemies.filter(func(enemy):return int(enemy.hp)>0)
+	if not first_enemy.is_empty():
+		var enemy=first_enemy[0];var point=session.view.map_to_world(Vector2(float(enemy.x),float(enemy.y)))
+		checks.littlegod_enemy_targeting=session.view._select_enemy_near(Vector2(point.x,point.z)) and session.selected_id==int(enemy.id)
+	else:checks.littlegod_enemy_targeting=false
+	checks.littlegod_hud=is_instance_valid(session.hud) and is_instance_valid(session.hud.page)
+	if checks.littlegod_hud:
+		session.hud._on_page("inventory")
+		checks.littlegod_inventory_content="ÇANTA" in session.hud.page_text.text and "eşya" in session.hud.page_text.text
+		checks.littlegod_inventory_freezes=session.panel_open
+		session.hud._close_page()
+		checks.littlegod_inventory_x_closes=not session.panel_open and not session.hud.page.visible
+		session.hud._on_page("quests")
+		checks.littlegod_quest_panel="SEFER" in session.hud.page_text.text and "Canlı düşman" in session.hud.page_text.text
+		session.hud._close_page()
+		var saved_world=session.private_view;var city_world=saved_world.duplicate(true);var building_id=int(city_world.kingdom.next_building)
+		city_world.kingdom.buildings.append({"id":building_id,"kind":"house","cell":0,"level":1,"progress":1000,"required":1000})
+		session.view._update_city(city_world,false)
+		checks.littlegod_city_building_3d=session.view.city_nodes.has(building_id) and session.view.city_nodes[building_id].has_node("SelectionRing")
+		checks.littlegod_creature_workers=session.view.city_workers.size()==city_world.kingdom.workers.size() and session.view.city_workers.values().all(func(actor):return actor.has_node("WorkArm"))
+		session.private_view=city_world
+		var city_point: Vector2=session.view.city_positions[building_id]
+		checks.littlegod_city_select=session.view._select_building_near(city_point) and session.selected_building_id==building_id and session.hud.selected_page=="building"
+		session.hud._close_page();session.view._update_city(saved_world,true);session.private_view=saved_world
+		var worker_world=saved_world.duplicate(true);var colony=load("res://legacy/scripts/colony.gd");var worker_id=int(worker_world.kingdom.workers[0].id)
+		var job_started=colony.start(worker_world,worker_id,"wood")
+		for step_index in range(10):worker_world.tick+=1;colony.tick(worker_world)
+		var cargo:int=int(worker_world.colony.jobs.get(str(worker_id),{}).get("buffer",0))
+		checks.littlegod_worker_gathering=job_started and cargo>0 and int(colony.collect(worker_world,worker_id))>0
 	var local = level._get_local_player()
 	if not is_instance_valid(local):
 		print("TEMPLATE_CLIENT ",JSON.stringify(checks));quit(1);return

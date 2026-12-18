@@ -1,0 +1,431 @@
+[
+  {
+    "id": "forest_axe",
+    "name": [
+      "Forester’s Axe",
+      "Ormancı Baltası"
+    ],
+    "description": [
+      "Timber output +50% for its equipped citizen.",
+      "Kuşanan sakinin odun üretimi +%50."
+    ],
+    "cost": {
+      "iron": 2,
+      "wood": 2
+    },
+    "effects": {
+      "lumber": 1500
+    },
+    "level": 9,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "iron_pick",
+    "name": [
+      "Iron Pick",
+      "Demir Kazma"
+    ],
+    "description": [
+      "Ore +50%, stone +35% for its equipped citizen.",
+      "Kuşanan sakinin cevheri +%50, taşı +%35."
+    ],
+    "cost": {
+      "iron": 2,
+      "wood": 1
+    },
+    "effects": {
+      "mine": 1500,
+      "quarry": 1350
+    },
+    "level": 9,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "field_sickle",
+    "name": [
+      "Rainseed Sickle",
+      "Yağmur Tohumu Orağı"
+    ],
+    "description": [
+      "Food output +35% for its equipped farmer.",
+      "Kuşanan çiftçinin besin üretimi +%35."
+    ],
+    "cost": {
+      "iron": 1,
+      "wood": 1
+    },
+    "effects": {
+      "farm": 1350
+    },
+    "level": 9,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "mason_hammer",
+    "name": [
+      "Mason’s Hammer",
+      "Taşçı Çekici"
+    ],
+    "description": [
+      "Stone and idle construction labor +25%.",
+      "Taş üretimi ve boştaki inşaat emeği +%25."
+    ],
+    "cost": {
+      "iron": 1,
+      "wood": 2
+    },
+    "effects": {
+      "quarry": 1250,
+      "builder": 1250
+    },
+    "level": 9,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "iron_sword",
+    "name": [
+      "Iron Sword",
+      "Demir Kılıç"
+    ],
+    "description": [
+      "+8 attack. A real forged weapon.",
+      "+8 saldırı. Gerçek dövülmüş silah."
+    ],
+    "cost": {
+      "iron": 2,
+      "wood": 1
+    },
+    "effects": {
+      "attack": 8
+    },
+    "category": "weapon",
+    "level": 11,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "reinforced_shield",
+    "name": [
+      "Reinforced Shield",
+      "Güçlendirilmiş Kalkan"
+    ],
+    "description": [
+      "+3 defense against incoming hits.",
+      "Gelen darbelere karşı +3 savunma."
+    ],
+    "cost": {
+      "iron": 2,
+      "wood": 2
+    },
+    "effects": {
+      "defense": 3
+    },
+    "category": "shield",
+    "level": 11,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "leather_armor",
+    "name": [
+      "Trailguard Armor",
+      "Patika Muhafızı Zırhı"
+    ],
+    "description": [
+      "+4 defense. Made from recovered leather.",
+      "+4 savunma. Getirilen deriden üretilir."
+    ],
+    "cost": {
+      "leather": 2,
+      "iron": 1
+    },
+    "effects": {
+      "defense": 4
+    },
+    "category": "armor",
+    "level": 13,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "healing_potion",
+    "name": [
+      "Herbal Draught",
+      "Şifalı Bitki İksiri"
+    ],
+    "description": [
+      "Restore 35 health. Consumed once.",
+      "35 can yeniler. Bir kez tüketilir."
+    ],
+    "cost": {
+      "herb": 1,
+      "wood": 1
+    },
+    "effects": {
+      "heal": 35
+    },
+    "category": "consumable",
+    "level": 13,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "thornblade",
+    "name": [
+      "Thornhide Blade",
+      "Dikenderi Kılıcı"
+    ],
+    "description": [
+      "+16 attack. Thornhide makes a sharper edge.",
+      "+16 saldırı. Dikenderi keskinliği artırır."
+    ],
+    "cost": {
+      "thornhide": 2,
+      "iron": 2,
+      "leather": 1
+    },
+    "effects": {
+      "attack": 16
+    },
+    "category": "weapon",
+    "level": 14,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "heartward",
+    "name": [
+      "Heart of Wildwood",
+      "Yabanorman Kalbi"
+    ],
+    "description": [
+      "+20 maximum health and +2 attack.",
+      "+20 azami can ve +2 saldırı."
+    ],
+    "cost": {
+      "heart": 1,
+      "iron": 1
+    },
+    "effects": {
+      "health": 20,
+      "attack": 2
+    },
+    "category": "artifact",
+    "level": 15,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "militia_kit",
+    "name": [
+      "Militia kit",
+      "Milis takımı"
+    ],
+    "description": [
+      "11 attack · 3 armor · range 48",
+      "11 saldırı · 3 zırh · menzil 48"
+    ],
+    "cost": {
+      "iron": 1,
+      "wood": 2
+    },
+    "effects": {
+      "attack": 11,
+      "defense": 3,
+      "range": 48,
+      "speed": 100
+    },
+    "category": "military",
+    "level": 17,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "spearman_kit",
+    "name": [
+      "Spearman kit",
+      "Mızrakçı takımı"
+    ],
+    "description": [
+      "14 attack · 2 armor · range 78",
+      "14 saldırı · 2 zırh · menzil 78"
+    ],
+    "cost": {
+      "iron": 1,
+      "wood": 2
+    },
+    "effects": {
+      "attack": 14,
+      "defense": 2,
+      "range": 78,
+      "speed": 90
+    },
+    "category": "military",
+    "level": 17,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "archer_kit",
+    "name": [
+      "Archer kit",
+      "Okçu takımı"
+    ],
+    "description": [
+      "10 attack · 1 armor · range 190",
+      "10 saldırı · 1 zırh · menzil 190"
+    ],
+    "cost": {
+      "iron": 1,
+      "wood": 2
+    },
+    "effects": {
+      "attack": 10,
+      "defense": 1,
+      "range": 190,
+      "speed": 85
+    },
+    "category": "military",
+    "level": 17,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "crystal_tonic",
+    "name": [
+      "Crystal Purification Tonic",
+      "Kristal Arındırma İksiri"
+    ],
+    "description": [
+      "Restore 35 health and remove scorpion poison. Heal button uses it first in the desert.",
+      "35 can yeniler ve akrep zehrini temizler. Çölde İyileş önce bunu kullanır."
+    ],
+    "cost": {
+      "desert_crystal": 2,
+      "herb": 1,
+      "gold": 1
+    },
+    "effects": {
+      "heal": 35
+    },
+    "category": "consumable",
+    "level": 22,
+    "ticks": 4,
+    "building": "forge"
+  },
+  {
+    "id": "sun_relic",
+    "name": [
+      "Ancient Sun Relic",
+      "Kadim Güneş Yadigârı"
+    ],
+    "description": [
+      "Unique Sunforged relic. Bring home and inspect to unlock ancient forging. Cannot be crafted or salvaged.",
+      "Eşsiz Güneşdövme yadigârı. Eve getirip inceleyerek kadim dövümü aç. Üretilemez ve sökülemez."
+    ],
+    "cost": {},
+    "effects": {},
+    "category": "artifact",
+    "level": 23,
+    "ticks": 1,
+    "building": "forge"
+  },
+  {
+    "id": "ancient_blade",
+    "name": [
+      "Ancient Iron Blade",
+      "Kadim Demir Kılıç"
+    ],
+    "description": [
+      "+20 attack. Requires researched Sun Relic and real ancient alloy.",
+      "+20 saldırı. Araştırılmış Güneş Yadigârı ve gerçek kadim alaşım gerekir."
+    ],
+    "cost": {
+      "ancient_alloy": 3,
+      "iron": 2,
+      "gold": 2
+    },
+    "effects": {
+      "attack": 20
+    },
+    "category": "weapon",
+    "level": 23,
+    "ticks": 6,
+    "building": "forge"
+  },
+  {
+    "id": "ruinwalker_armor",
+    "name": [
+      "Ruinwalker Armor",
+      "Harabe Gezgini Zırhı"
+    ],
+    "description": [
+      "+18 health, +4 defense, reduces dungeon trap damage by 4 (minimum 1).",
+      "+18 can, +4 savunma; zindan tuzağı hasarını 4 azaltır (en az 1)."
+    ],
+    "cost": {
+      "ancient_alloy": 2,
+      "iron": 1,
+      "leather": 1
+    },
+    "effects": {
+      "health": 18,
+      "defense": 4,
+      "hazard_resist": 4
+    },
+    "category": "armor",
+    "level": 23,
+    "ticks": 5,
+    "building": "forge"
+  },
+  {
+    "id": "sunguard_shield",
+    "name": [
+      "Sunguard Shield",
+      "Güneş Muhafızı Kalkanı"
+    ],
+    "category": "shield",
+    "effects": {
+      "defense": 7
+    },
+    "cost": {
+      "sentinel_core": 1,
+      "ancient_alloy": 1,
+      "iron": 1,
+      "gold": 1
+    },
+    "level": 23,
+    "ticks": 5,
+    "description": [
+      "+7 defense. Forged from a real Sentinel Core and ancient alloy.",
+      "+7 savunma. Gerçek Muhafız Çekirdeği ve kadim alaşımdan dövülür."
+    ],
+    "building": "forge"
+  },
+  {
+    "id": "sunstone_talisman",
+    "name": [
+      "Sunstone Talisman",
+      "Güneştaşı Tılsımı"
+    ],
+    "category": "artifact",
+    "effects": {
+      "hazard_resist": 2
+    },
+    "cost": {
+      "sunstone_fragment": 2,
+      "gold": 2
+    },
+    "level": 23,
+    "ticks": 4,
+    "description": [
+      "Reduces dungeon trap damage by 2. Stacks with Ruinwalker Armor; minimum damage 1.",
+      "Zindan tuzağı hasarını 2 azaltır. Harabe Gezgini Zırhı ile birleşir; en az hasar 1."
+    ],
+    "building": "forge"
+  }
+]

@@ -73,7 +73,10 @@ func inventory():
 		var gear=HBoxContainer.new();gear.alignment=BoxContainer.ALIGNMENT_CENTER;v.add_child(gear);gear.add_theme_constant_override("separation",int(p.px(6)))
 		var hero=game.world.kingdom.adventure.hero;var path="res://assets/rpg/"+str(hero.get("class","warrior"))+".png"
 		if not ResourceLoader.exists(path):path="res://assets/rpg/warrior.png"
-		var portrait=p.image(load(path),Vector2(p.px(205),p.px(160)));portrait.set_script(preload("res://scripts/rpg_portrait.gd"));portrait.ui=ui;gear.add_child(portrait)
+		if game.combat_3d_preview:
+			gear.add_child(preload("res://scripts/inventory_3d_portrait.gd").create(game.world,Vector2(p.px(205),p.px(160))))
+		else:
+			var portrait=p.image(load(path),Vector2(p.px(205),p.px(160)));portrait.set_script(preload("res://scripts/rpg_portrait.gd"));portrait.ui=ui;gear.add_child(portrait)
 		var equipment=GridContainer.new();equipment.size_flags_horizontal=Control.SIZE_SHRINK_CENTER;equipment.columns=5;equipment.add_theme_constant_override("h_separation",int(p.px(3)));equipment.add_theme_constant_override("v_separation",int(p.px(3)));gear.add_child(equipment)
 		for slot in ["ear_left","head","ear_right","neck","armor","belt","weapon","hands","shield","ring_left","legs","ring_right","feet","artifact"]:equipment_slot(equipment,slot)
 		v.add_child(p.text(hero.name+" · "+R.NAMES[hero.get("class","warrior")]+" · Lv "+str(H.level(hero)),19,T.GOLD))

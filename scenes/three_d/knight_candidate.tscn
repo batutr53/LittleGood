@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/quaternius_actor_candidate.gd" id="script"]
+[ext_resource type="PackedScene" path="res://assets/third_party/quaternius/knight/KnightCharacter.fbx" id="model"]
+[node name="KnightCandidate" type="Node3D"]
+script = ExtResource("script")
+[node name="Model" parent="." instance=ExtResource("model")]
+scale = Vector3(0.4,0.4,0.4)

@@ -152,7 +152,7 @@ func _on_slot_double_clicked(slot_index: int) -> void:
 	if not slot or slot.is_empty():
 		return
 
-	var item := ItemDatabase.get_item(slot.item_id)
+	var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(slot.item_id)
 	if not item or not item.context_options.has(Item.ContextOptions.EQUIP):
 		return
 	if (
@@ -181,7 +181,7 @@ func _handle_right_click(slot_index: int):
 	else:
 		slot = player_inventory.get_slot(slot_index)
 	if slot and not slot.is_empty():
-		current_item = ItemDatabase.get_item(slot.item_id)
+		current_item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(slot.item_id)
 		if current_item:
 			_hide_tooltip()
 			var context_menu = PopupMenu.new()
@@ -420,3 +420,6 @@ func handle_hat_equip(from_slot: int, item: Dictionary):
 func handle_backpack_equip(from_slot: int, item: Dictionary) -> void:
 	if current_player and from_slot >= 0 and item.inventory_type == Item.ItemType.BACKPACK:
 		current_player.request_equip_item.rpc_id(1, from_slot, Item.ItemType.BACKPACK)
+
+
+

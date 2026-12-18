@@ -1,0 +1,1070 @@
+[
+  {
+    "source": "assets/adventure/ancient-road.svg",
+    "sha256": "b831ecdfef143c7418cdc13c5353a2e9943af3bbcf12162b23ea8febb293fd23"
+  },
+  {
+    "source": "assets/adventure/ancient_alloy.svg",
+    "sha256": "b8e813d9e0be6df562f4db1183df548edcb0ce467a249ebec37f9d2017815e69"
+  },
+  {
+    "source": "assets/adventure/ancient_sentinel.svg",
+    "sha256": "b7e1306792e3d762ad682a83e5f431aeccfc4e100bb873dfa379270c43695a6f"
+  },
+  {
+    "source": "assets/adventure/ashen-desert-ground.svg",
+    "sha256": "6a0efafa7269c4de9688c57c2eb9041146d2d952843bbee22c46a3a328b04e14"
+  },
+  {
+    "source": "assets/adventure/ashen-desert-preview.svg",
+    "sha256": "66196cdd4fa5f885122b1e36ffb1d7e01b2a7bc114a75ca25be6a170391e4dd9"
+  },
+  {
+    "source": "assets/adventure/audio/door.wav",
+    "sha256": "9cb67002994e2f760c31a062b9b6cbcbd6bc221a1dc3665b5f69fed435731c58"
+  },
+  {
+    "source": "assets/adventure/audio/impact.wav",
+    "sha256": "0a57d8f0611a98446cefcc939db573db0101ffe49a286b3f9be42141efbb3b07"
+  },
+  {
+    "source": "assets/adventure/audio/relic.wav",
+    "sha256": "87ea2fa8c079211e98209591cb4420112707a00f0a67bcb193a54e61ac3825ab"
+  },
+  {
+    "source": "assets/adventure/audio/step.wav",
+    "sha256": "2088a8c36aa0bafb2bf5a89e607fced4c3c0b935103173399e9d462b5266d57a"
+  },
+  {
+    "source": "assets/adventure/audio/swing.wav",
+    "sha256": "35b0fdfdd9b41243a0dd155dab12e838a906dbbef85536c19ba9fc7d9d12cce1"
+  },
+  {
+    "source": "assets/adventure/audio/switch.wav",
+    "sha256": "112e2be9481cbed3bf97073046e8742bdfd01c59681fb014dd98792069143537"
+  },
+  {
+    "source": "assets/adventure/audio/trap_active.wav",
+    "sha256": "7fecd5638285fe2921811b66ec1eb90070ee35b44b345e987b87f1e62c7e868f"
+  },
+  {
+    "source": "assets/adventure/audio/trap_warning.wav",
+    "sha256": "c718d4b9b031e7f7a25aa95d261ebccf3ff0b59c993075d06d72eef72033d834"
+  },
+  {
+    "source": "assets/adventure/cave_stalker.svg",
+    "sha256": "3cc079f925ff6b96c5965014c2b4dc29c8a6478781c01127ecff17a160a3271d"
+  },
+  {
+    "source": "assets/adventure/chest.svg",
+    "sha256": "e024b87e63e1f632e1350b950fe7faa3598716ca88cd1ee0b33e21753f84d23b"
+  },
+  {
+    "source": "assets/adventure/desert-palm.svg",
+    "sha256": "27f40f48f5cca89e2dabebc3b4039ca7cb2e00d73d8061b29c6e7adab6e1b0fb"
+  },
+  {
+    "source": "assets/adventure/desert-rock.svg",
+    "sha256": "a09d0273432ab07fc03c2d8b3fee24c52b90b8f85f2defcce0f03332c183811e"
+  },
+  {
+    "source": "assets/adventure/desert_crystal.svg",
+    "sha256": "547dff149146641b84351a339fdf12cc096fbd119507cca25969ef91d86d7c27"
+  },
+  {
+    "source": "assets/adventure/dune_scorpion.svg",
+    "sha256": "82ac4a9b23039a1fb53e74477c4840b497179139fce661c0960cfc6be95e5cfa"
+  },
+  {
+    "source": "assets/adventure/enemies.json",
+    "sha256": "af5bac0e898201d00ac8311ed29c72325cbf637e2f59ba56538f70908f46ee60"
+  },
+  {
+    "source": "assets/adventure/forgotten-mine.svg",
+    "sha256": "0dd06ffbda63fcb8e1b1116072b042118a8a2b3d8a538031d9a9fadb71444767"
+  },
+  {
+    "source": "assets/adventure/healing_potion.svg",
+    "sha256": "30a28185ab82d4d7189ce054169a30d6c7d0e84fe245da74fd50f07d459cb972"
+  },
+  {
+    "source": "assets/adventure/heartward.svg",
+    "sha256": "843c2b42938bfe6be0607c2de0d6267790c888c12a5b3fa1fba21b1c2cf0b2ee"
+  },
+  {
+    "source": "assets/adventure/herb.svg",
+    "sha256": "ff91b623076263a0ac711ea00f81b64cb89b9ba63df1c6d25319b400d71ce6ea"
+  },
+  {
+    "source": "assets/adventure/iron-hills-ground.svg",
+    "sha256": "573f38361524ef8f17be85eefec8741922eaacfe74dfa25d7fda11d9681958d2"
+  },
+  {
+    "source": "assets/adventure/iron-hills-preview.svg",
+    "sha256": "9770ff0ff26686a7147789f8fa120b8c90c77d39a71f74e7ffec7dd735b0db77"
+  },
+  {
+    "source": "assets/adventure/iron_sword.svg",
+    "sha256": "aa0ca04a01e1566a2413f911afa1845781fcdc717c7ced86aacd36bd258cc961"
+  },
+  {
+    "source": "assets/adventure/leather_armor.svg",
+    "sha256": "5f3d11d58f603237311f6f2e899c5d159f58128bbf2c8c3c8d1556daded277f1"
+  },
+  {
+    "source": "assets/adventure/mine-cart.svg",
+    "sha256": "d7a8b12d3465f4ac4a24e1e7eb6251ab6785f0839a40243cf87a360a33cdfe00"
+  },
+  {
+    "source": "assets/adventure/mountain-pine.svg",
+    "sha256": "700c201f3a2c7db5c2505f46034ddb9038eda9c58655814b57f1c2122d99fbae"
+  },
+  {
+    "source": "assets/adventure/mountain-rock.svg",
+    "sha256": "d13705e7a64ccf8d2c786d2cdb76823149eefb887bc104d6baac60494587760b"
+  },
+  {
+    "source": "assets/adventure/ore-vein.svg",
+    "sha256": "a7f73097934887a5ab6683ad7706a706de1c44223f47305fbc5ffc997c34eb58"
+  },
+  {
+    "source": "assets/adventure/reinforced_shield.svg",
+    "sha256": "a5ac16c6631a1ef0c715e2135cb789af510525d7edf59e18b74ad5a061f7075a"
+  },
+  {
+    "source": "assets/adventure/ruin_sentinel.svg",
+    "sha256": "69e7b52e029bb07160e1e9fbc6661a3184f6e010edb6768ea0be2611b93c958a"
+  },
+  {
+    "source": "assets/adventure/sanctuary-ground.svg",
+    "sha256": "28267c30f1669929f832b88c4d8522eede86b9137a78a0f50975e1fa3e6541f0"
+  },
+  {
+    "source": "assets/adventure/sanctuary-preview.svg",
+    "sha256": "e6c281ec99efc137e0ea224899f6907a9ac4d199c0ed0904bd195f775cdc889a"
+  },
+  {
+    "source": "assets/adventure/sanctuary-wall.svg",
+    "sha256": "1aa610329ec99334ddeb8232f39c82bf346092f8c175cdea50e278e975b9b511"
+  },
+  {
+    "source": "assets/adventure/sand_stalker.svg",
+    "sha256": "71e771546e74ab248e77e4f2b8cf9625c97af8ba46524789f601325f09f5d7aa"
+  },
+  {
+    "source": "assets/adventure/sentinel_core.svg",
+    "sha256": "dcb7d267d52194148ba31ba578fe72fb88b1c03327ee2ba96eec8b7e4153fb33"
+  },
+  {
+    "source": "assets/adventure/spider-painted-v2.png",
+    "sha256": "48adb4b52afad6e9f48a338c9946a53a95e751ff7631684690c2a48e8d06e364"
+  },
+  {
+    "source": "assets/adventure/spider.svg",
+    "sha256": "32234a385fe31b5c73e0ca7786f8725265c9703e44dede665e085a16ba077b8d"
+  },
+  {
+    "source": "assets/adventure/stone_crawler.svg",
+    "sha256": "7b07dcbc54cd95c39a310f9663bbbca48e36c19789f71f0ea6dea1c5c2250a18"
+  },
+  {
+    "source": "assets/adventure/sun-relic-pedestal.svg",
+    "sha256": "847d11a178a4d0655196d175fa88cae7a6442c62e976aa6c563d50273a7bf07b"
+  },
+  {
+    "source": "assets/adventure/sun_shade.svg",
+    "sha256": "5835986d2b79ee4a176e9aed9b03505af94158b923847cb5221192ddb452bbd0"
+  },
+  {
+    "source": "assets/adventure/sunforged-tablet.svg",
+    "sha256": "7b9a214ad96e52f237c6971f305dae46f9442876f3988502f2fbeb2c2b9fd71b"
+  },
+  {
+    "source": "assets/adventure/sunstone_fragment.svg",
+    "sha256": "fcea9cdff2ff0bcd6656be3d5ff1a4afb2663959e986d6df594a406ac4e44cd9"
+  },
+  {
+    "source": "assets/adventure/sunward_warden.svg",
+    "sha256": "eca7c5b518916f10c0f186decfd4973d063b44e2a224974b44da62abc98fa3fd"
+  },
+  {
+    "source": "assets/adventure/thorn-painted-v2.png",
+    "sha256": "f1ebad2fd23a23e99d172ed15deab34e4ea720e8f234524a999e595eda42431b"
+  },
+  {
+    "source": "assets/adventure/thorn.svg",
+    "sha256": "c6caa77a385fe0d498fc4fb868226050374b72930dd35ebf12e8a2c145a404a7"
+  },
+  {
+    "source": "assets/adventure/thornblade.svg",
+    "sha256": "3c18fe7d50fc6f01eabf27bb4f469df432d20766dd6696791efeddfe68494cc7"
+  },
+  {
+    "source": "assets/adventure/thornheart.svg",
+    "sha256": "04b9c52100da4d79ce63b5ba19b176a31540e64ecfac7de6d884692496ff7874"
+  },
+  {
+    "source": "assets/adventure/warrior.png",
+    "sha256": "ceeaf02659f6f60daeb7b88ee72cb69edb7bf09f380acf19a49ef70a151460db"
+  },
+  {
+    "source": "assets/adventure/wildwood-ground-premium.svg",
+    "sha256": "9c9427b98ef6b77740ec7c21eb6785ffef57346c22355543bf360a7caa08e31b"
+  },
+  {
+    "source": "assets/adventure/wildwood-ground.svg",
+    "sha256": "30f805b4b24021c0aaf816dbb0c395f4b9f4500c0dba7a8735d361ae40c3ec3b"
+  },
+  {
+    "source": "assets/adventure/wolf-painted-v2.png",
+    "sha256": "435735bf5c1a390c595c75ca370dbae48af4d5a99d1a63f659ab846df221e103"
+  },
+  {
+    "source": "assets/adventure/wolf.svg",
+    "sha256": "a180bc6752feb100c5d9931a38795c9a6946caad8b9bbe6a776aa4513720873a"
+  },
+  {
+    "source": "assets/cosmetics/atlas.svg",
+    "sha256": "85fd48168f22627f774e063500b6229e5c49635a286d44e2ef4601a7657aea16"
+  },
+  {
+    "source": "assets/cosmetics/catalog.json",
+    "sha256": "5d54d758aa240fc6238a334a49bfd1532d7ad2a004a3204a241168f88bc88ead"
+  },
+  {
+    "source": "assets/kingdom/ancient_blade.svg",
+    "sha256": "9c7defc66c555139d67f64bb0ad19fd395c9f21ee0f4625bc370fe85754e4d6b"
+  },
+  {
+    "source": "assets/kingdom/archer.svg",
+    "sha256": "1d20768a8677cd7c15cf4e0e456d19508d34e55f0edc0c365fd91bfc29ed1c00"
+  },
+  {
+    "source": "assets/kingdom/archer_kit.svg",
+    "sha256": "1d20768a8677cd7c15cf4e0e456d19508d34e55f0edc0c365fd91bfc29ed1c00"
+  },
+  {
+    "source": "assets/kingdom/arin.png",
+    "sha256": "c0c1970f054aecea0a13708e27804b723faa407320d763d0b22128123b96fa03"
+  },
+  {
+    "source": "assets/kingdom/armory_element_scroll.svg",
+    "sha256": "2d186a3b6a1691e63d5bf7ed40b9f46aeecbae98d3dc931798964aca9742060e"
+  },
+  {
+    "source": "assets/kingdom/armory_rebirth_scroll.svg",
+    "sha256": "2d186a3b6a1691e63d5bf7ed40b9f46aeecbae98d3dc931798964aca9742060e"
+  },
+  {
+    "source": "assets/kingdom/armory_refine_scroll.svg",
+    "sha256": "2d186a3b6a1691e63d5bf7ed40b9f46aeecbae98d3dc931798964aca9742060e"
+  },
+  {
+    "source": "assets/kingdom/armory_reverse_scroll.svg",
+    "sha256": "2d186a3b6a1691e63d5bf7ed40b9f46aeecbae98d3dc931798964aca9742060e"
+  },
+  {
+    "source": "assets/kingdom/barracks.svg",
+    "sha256": "b7a74465d2137fd7c8f9d4de8f1339118fcc223c177b54148069e212f736656a"
+  },
+  {
+    "source": "assets/kingdom/bow.svg",
+    "sha256": "29022d6198c20c3259b32368138f1642a2c9e3a1c4f00898155e32ba79e49d0c"
+  },
+  {
+    "source": "assets/kingdom/buildings-atlas.svg",
+    "sha256": "6b7b291456a6cdf1f1b863b5953be637556e88a1eddeadc09ee7efb434cbcc81"
+  },
+  {
+    "source": "assets/kingdom/buildings.json",
+    "sha256": "91c4690470e16e0c14618946824f180bb418c9822607a1f9aa69ea52f82cccfd"
+  },
+  {
+    "source": "assets/kingdom/captain.svg",
+    "sha256": "74cfc775c67b77a97b5868ecee9366f2cd5f4e0ed96877c6cf17b43869627935"
+  },
+  {
+    "source": "assets/kingdom/crystal_tonic.svg",
+    "sha256": "bb86c2f75220b253f312ac3ec0c522836c7118a464bdb9dd09123a2c2f2cb19d"
+  },
+  {
+    "source": "assets/kingdom/farm.svg",
+    "sha256": "aab38417f21403b9924a91cf4acb9d4593884e8b0682e9169f67fd68f4849536"
+  },
+  {
+    "source": "assets/kingdom/field_sickle.svg",
+    "sha256": "6f8443fbfc89997daff2d1a6f4a1e2230fcf5a2432b73ec044bf9a123e9fd3f7"
+  },
+  {
+    "source": "assets/kingdom/forest_axe.svg",
+    "sha256": "053de5a820ff16a68c91802df561b043f0f8ddb3cfb6b1e9d5f77d4474a5e23d"
+  },
+  {
+    "source": "assets/kingdom/forge.svg",
+    "sha256": "dcdd7a20da020e4626762c2d1ca96e627d49b955473185552435da160d5ed318"
+  },
+  {
+    "source": "assets/kingdom/furnace.svg",
+    "sha256": "bdb71859f82d725845d3df9c799633085119d1b213d8c71e3449d885c3575100"
+  },
+  {
+    "source": "assets/kingdom/healing_potion.svg",
+    "sha256": "30a28185ab82d4d7189ce054169a30d6c7d0e84fe245da74fd50f07d459cb972"
+  },
+  {
+    "source": "assets/kingdom/heartward.svg",
+    "sha256": "843c2b42938bfe6be0607c2de0d6267790c888c12a5b3fa1fba21b1c2cf0b2ee"
+  },
+  {
+    "source": "assets/kingdom/high_mage_weapon.svg",
+    "sha256": "349f2413d82583fc2f058dec5204089c890e3a5a7e774e71cc1b8912e6e19dd6"
+  },
+  {
+    "source": "assets/kingdom/high_priest_weapon.svg",
+    "sha256": "9e2d64bba346d04f05c92b710d76de734b0f7fb1238f7d3c2eaeded672bff82b"
+  },
+  {
+    "source": "assets/kingdom/high_rogue_weapon.svg",
+    "sha256": "5805a560f31d9b36d173918b7e6fe405e5816e312381efaf077a085fee18213a"
+  },
+  {
+    "source": "assets/kingdom/high_warrior_weapon.svg",
+    "sha256": "5d07037a4e056c8c032dd5aa93f4b28a4a7d689bbdbc7dba7e8c67e8a2727ffd"
+  },
+  {
+    "source": "assets/kingdom/house.svg",
+    "sha256": "ba1351dcc63cf90aa3425a3f5e37699b5e0d432808af768e715239f49615eb26"
+  },
+  {
+    "source": "assets/kingdom/industry-atlas.svg",
+    "sha256": "92cfa5ce1965c4259e371eabd5522fc72c1be4415cb896fcc54a2252d358c018"
+  },
+  {
+    "source": "assets/kingdom/iron_pick.svg",
+    "sha256": "3dc235e21f47ac2a426491b2f2a6fb6c71bd16940b6f3272accf24d56fb6d54a"
+  },
+  {
+    "source": "assets/kingdom/iron_sword.svg",
+    "sha256": "aa0ca04a01e1566a2413f911afa1845781fcdc717c7ced86aacd36bd258cc961"
+  },
+  {
+    "source": "assets/kingdom/leather_armor.svg",
+    "sha256": "5f3d11d58f603237311f6f2e899c5d159f58128bbf2c8c3c8d1556daded277f1"
+  },
+  {
+    "source": "assets/kingdom/legend_mage_weapon.svg",
+    "sha256": "349f2413d82583fc2f058dec5204089c890e3a5a7e774e71cc1b8912e6e19dd6"
+  },
+  {
+    "source": "assets/kingdom/legend_priest_weapon.svg",
+    "sha256": "9e2d64bba346d04f05c92b710d76de734b0f7fb1238f7d3c2eaeded672bff82b"
+  },
+  {
+    "source": "assets/kingdom/legend_rogue_weapon.svg",
+    "sha256": "5805a560f31d9b36d173918b7e6fe405e5816e312381efaf077a085fee18213a"
+  },
+  {
+    "source": "assets/kingdom/legend_warrior_weapon.svg",
+    "sha256": "5d07037a4e056c8c032dd5aa93f4b28a4a7d689bbdbc7dba7e8c67e8a2727ffd"
+  },
+  {
+    "source": "assets/kingdom/lumber.svg",
+    "sha256": "e3580e749439b93309d3bfb40cf9bd256cd17b40faa98c7ec12651c9ae9d1a05"
+  },
+  {
+    "source": "assets/kingdom/marketplace.svg",
+    "sha256": "6af08990530a608a51a3f579ea6b7d6317399234a18bd5584f438a4032148c50"
+  },
+  {
+    "source": "assets/kingdom/mason_hammer.svg",
+    "sha256": "9705a3f23ccaea888c146f7396ea44951620712b702e1e3a0029689b657a0a1b"
+  },
+  {
+    "source": "assets/kingdom/militia.svg",
+    "sha256": "6ff83abb4258ebf933f1262a1c164826f5df822974f1f4511e4cecb7af791029"
+  },
+  {
+    "source": "assets/kingdom/militia_kit.svg",
+    "sha256": "6ff83abb4258ebf933f1262a1c164826f5df822974f1f4511e4cecb7af791029"
+  },
+  {
+    "source": "assets/kingdom/mine.svg",
+    "sha256": "d378700fd9ce4720e5a89620a9b8aec18bc30eebc2ef829a769385a11cb0aa0b"
+  },
+  {
+    "source": "assets/kingdom/quarry.svg",
+    "sha256": "5a9159682d23d1fde467811adaf60605f60827b72124aa1c944f9d08009b3bc2"
+  },
+  {
+    "source": "assets/kingdom/quests.json",
+    "sha256": "02be3ed8a9e42b98e302df9d959add7ab66741aae0030c916bb077c28cb183b3"
+  },
+  {
+    "source": "assets/kingdom/raider.svg",
+    "sha256": "1feabf10c540f2600b9b9bfe3754c5110b936cd78eee75b316967f93ac407d0e"
+  },
+  {
+    "source": "assets/kingdom/recipes.json",
+    "sha256": "762e40f01e4986b002794f406ad6831e8e7b7d2d55088afc9b5aa90a7554c73e"
+  },
+  {
+    "source": "assets/kingdom/reinforced_shield.svg",
+    "sha256": "a5ac16c6631a1ef0c715e2135cb789af510525d7edf59e18b74ad5a061f7075a"
+  },
+  {
+    "source": "assets/kingdom/rpg_belt.svg",
+    "sha256": "57193a192e185eed9d23c8291f0779d2aec387c75a802b5f693e4fe17ddadf36"
+  },
+  {
+    "source": "assets/kingdom/rpg_ear_left.svg",
+    "sha256": "5f1ab63067ad249ea197f62eb18436c100dc4789c9e9d4711b4062255f2da694"
+  },
+  {
+    "source": "assets/kingdom/rpg_mage_armor.svg",
+    "sha256": "f862f3554901dddd6f15432916566e45ffb12fe092371866cc5291afaa907906"
+  },
+  {
+    "source": "assets/kingdom/rpg_mage_feet.svg",
+    "sha256": "9b7df3c281c70ba3b3357ab32810cd934d324a09dac476e0d87c22696f0ebd65"
+  },
+  {
+    "source": "assets/kingdom/rpg_mage_hands.svg",
+    "sha256": "bb4b1638b63fbd8ad00d487dc30ea0895dde55622ff39274fdb6e1227ef9f2e0"
+  },
+  {
+    "source": "assets/kingdom/rpg_mage_head.svg",
+    "sha256": "4840961e53b5d12b32be36c0d6d2f0432a675f8123fa7211dee942ff3c4d797b"
+  },
+  {
+    "source": "assets/kingdom/rpg_mage_legs.svg",
+    "sha256": "8e7480a3a31e54cda836f4b6990cecd8744be8806cd204bfd2567d10010c1faf"
+  },
+  {
+    "source": "assets/kingdom/rpg_mage_weapon.svg",
+    "sha256": "349f2413d82583fc2f058dec5204089c890e3a5a7e774e71cc1b8912e6e19dd6"
+  },
+  {
+    "source": "assets/kingdom/rpg_neck.svg",
+    "sha256": "0907157a7df12e49e7cfea62c479a4c2e4ac776ba20d8d55b1a09d0a57821676"
+  },
+  {
+    "source": "assets/kingdom/rpg_priest_armor.svg",
+    "sha256": "efe2bce6eb2322613c4808b50c68c68e00c09f144dfdd477612df0fe1209eca3"
+  },
+  {
+    "source": "assets/kingdom/rpg_priest_feet.svg",
+    "sha256": "81e59fffa7947f70ef43b3519dda41fcc249cc55a2c0637f3dee9b9c4aaf8b25"
+  },
+  {
+    "source": "assets/kingdom/rpg_priest_hands.svg",
+    "sha256": "7e034b8d759133427109fc27bc8def193b550be12923782e1aaff61dfd11c32f"
+  },
+  {
+    "source": "assets/kingdom/rpg_priest_head.svg",
+    "sha256": "09dedd5ef547c2711a5dd5bcc5e30eab308dc71cb5c54302217a2c25553ce993"
+  },
+  {
+    "source": "assets/kingdom/rpg_priest_legs.svg",
+    "sha256": "7833d4fe1407a7104081649312ee231a95faf6faa3edd007a53b881089efcf35"
+  },
+  {
+    "source": "assets/kingdom/rpg_priest_weapon.svg",
+    "sha256": "9e2d64bba346d04f05c92b710d76de734b0f7fb1238f7d3c2eaeded672bff82b"
+  },
+  {
+    "source": "assets/kingdom/rpg_ring_left.svg",
+    "sha256": "4c58cd2cf5a6dd06b064f444bbe11deb5f5a0873f87b923230b1fc1cf0a693d2"
+  },
+  {
+    "source": "assets/kingdom/rpg_rogue_armor.svg",
+    "sha256": "394071d69b701097a2c85e3fdba6de6b2a15e8550c855951e267d8cca501c396"
+  },
+  {
+    "source": "assets/kingdom/rpg_rogue_feet.svg",
+    "sha256": "0a191ba9fc2117253dbf926a3836f6e87ea9a82d95af3f92321e8f792daa8eda"
+  },
+  {
+    "source": "assets/kingdom/rpg_rogue_hands.svg",
+    "sha256": "a1f73d7fa56efad9973c191109799966856cb971675d52a0e41bedad956b10fb"
+  },
+  {
+    "source": "assets/kingdom/rpg_rogue_head.svg",
+    "sha256": "dccbdf542712d57c149470dd75c33b7bd7015e6254543fa5f961002d908281d9"
+  },
+  {
+    "source": "assets/kingdom/rpg_rogue_legs.svg",
+    "sha256": "5281df55e5755d9e8635c09e1967fd151398986cc597c701176f0a2e39e61dc2"
+  },
+  {
+    "source": "assets/kingdom/rpg_rogue_weapon.svg",
+    "sha256": "5805a560f31d9b36d173918b7e6fe405e5816e312381efaf077a085fee18213a"
+  },
+  {
+    "source": "assets/kingdom/rpg_warrior_armor.svg",
+    "sha256": "e903628cae4260151a7a4b64750e463ca2f2b8beda390e3d321d7e5c8cc41eb0"
+  },
+  {
+    "source": "assets/kingdom/rpg_warrior_feet.svg",
+    "sha256": "15bd85176a028eb1843fc363caaf6040def3d87d10449060fa851c85889cdb90"
+  },
+  {
+    "source": "assets/kingdom/rpg_warrior_hands.svg",
+    "sha256": "a60f8ded656a050f1b712befc06ab7603f5bd0891c7c8ceecb781504ed0e9e8c"
+  },
+  {
+    "source": "assets/kingdom/rpg_warrior_head.svg",
+    "sha256": "527bd57dc2dc7a96a4c9eb390d6973df9cd686f7428b5e0de63696eec31416fb"
+  },
+  {
+    "source": "assets/kingdom/rpg_warrior_legs.svg",
+    "sha256": "977171304519943dee624d434da752264bc87223d2269b3763367871fe238aab"
+  },
+  {
+    "source": "assets/kingdom/rpg_warrior_weapon.svg",
+    "sha256": "5d07037a4e056c8c032dd5aa93f4b28a4a7d689bbdbc7dba7e8c67e8a2727ffd"
+  },
+  {
+    "source": "assets/kingdom/ruinwalker_armor.svg",
+    "sha256": "83a61ab4abf418eea8bbfcb988121ea3aa6a4925b36e647d6801d7f442901914"
+  },
+  {
+    "source": "assets/kingdom/scaffold.svg",
+    "sha256": "923e14a1cf529401adb8aa7dcf48e25d9e7c4e84d791cfed6d7e49d5c173daf4"
+  },
+  {
+    "source": "assets/kingdom/spearman.svg",
+    "sha256": "b29a511ba6e7e85d17c4fff1e069dcec45b1d160150cc7426979ee1cb2869558"
+  },
+  {
+    "source": "assets/kingdom/spearman_kit.svg",
+    "sha256": "b29a511ba6e7e85d17c4fff1e069dcec45b1d160150cc7426979ee1cb2869558"
+  },
+  {
+    "source": "assets/kingdom/storage.svg",
+    "sha256": "1ada8cb45da1d99d00986cac5b92ec9fc4fef115aa620d1f9141e294b82e3e0d"
+  },
+  {
+    "source": "assets/kingdom/sun_relic.svg",
+    "sha256": "15eff97d4d932dd65d91017bb76268fa7d65b28e09de134cab18f330fc31d2eb"
+  },
+  {
+    "source": "assets/kingdom/sunguard_shield.svg",
+    "sha256": "0655892b1e15140cf1947654b0ab6b187212b47d61a76dd0af3a8c624a6e715f"
+  },
+  {
+    "source": "assets/kingdom/sunstone_talisman.svg",
+    "sha256": "85e99e14ada35e9400d0d43ba23d5f59cb00dff2333035b724ec142725348c53"
+  },
+  {
+    "source": "assets/kingdom/thornblade.svg",
+    "sha256": "3c18fe7d50fc6f01eabf27bb4f469df432d20766dd6696791efeddfe68494cc7"
+  },
+  {
+    "source": "assets/kingdom/townhall.svg",
+    "sha256": "7cbdc3b04c4f9fefe4b020a91f9c305d9b9c3b24725aa1a052fcb3ea867ab89d"
+  },
+  {
+    "source": "assets/kingdom/trade_routes.json",
+    "sha256": "632dfb9f64eedb2931f94f5f3c297f70b84c0b5cb778bf07f5c96a6735619b69"
+  },
+  {
+    "source": "assets/kingdom/wagon.svg",
+    "sha256": "78290edbcdf7caaf78ace7b030b4dbd099bd48f29cf94a1227f7527982137bde"
+  },
+  {
+    "source": "assets/kingdom/wall.svg",
+    "sha256": "7fe1867ed170126e739b8437e600d325e77021521a6ee0cf5eed29480f3c2492"
+  },
+  {
+    "source": "assets/kingdom/watchtower.svg",
+    "sha256": "f10ae9435c22f2838bac7cf7fcb12c2bb7d24efdc3613b8002b02ad145564ed7"
+  },
+  {
+    "source": "assets/rpg/armory-equipment.json",
+    "sha256": "03bb198cb0c9bdb3fcb34ce9c2546618567fdd2f304c6a5a45622f6e59433c04"
+  },
+  {
+    "source": "assets/rpg/class-sets.json",
+    "sha256": "92aec855c79abc3ed49e0148c5874d04533e93e50f745ea431218b3c589bf3e4"
+  },
+  {
+    "source": "assets/rpg/equipment-atlas-v2.png",
+    "sha256": "008acd221df0f8b38d790c30583f9e925dcc64b5277030a1cd68ae877b21fb27"
+  },
+  {
+    "source": "assets/rpg/equipment-atlas-v2.provenance.json",
+    "sha256": "00d25af1fc8cdf273718dd8330eccd56fb12347b90d91370d44abcd2c20f0983"
+  },
+  {
+    "source": "assets/rpg/equipment.json",
+    "sha256": "f03ed4435b0c84edbf95e5298f2fbdc34824772393c3dec4d0e688eb1f5bd5a1"
+  },
+  {
+    "source": "assets/rpg/forge-rules.json",
+    "sha256": "2e87a92028457ec31791435535f68c044027cf2993fefb4710d05fb1bdc465bd"
+  },
+  {
+    "source": "assets/rpg/mage.png",
+    "sha256": "572adc6b152f77983ea8d68158571c2075375d645dfedcb5452c8466ffc7d3fe"
+  },
+  {
+    "source": "assets/rpg/priest.png",
+    "sha256": "bfc1f350a243bca8eb38c1dafffb48d4aca0e5d4b6e975a7fcdeefc412d5bc8c"
+  },
+  {
+    "source": "assets/rpg/provenance.json",
+    "sha256": "a8b2213cf2603e1deb0676b46bfbf79368a7cbda0d1be582512d7ffe35f33367"
+  },
+  {
+    "source": "assets/rpg/rogue.png",
+    "sha256": "3efd34bd7ec791ac1dc7c60cd562fa398abc7a4c445c6ef66558722fce04a2d1"
+  },
+  {
+    "source": "assets/rpg/skill-behaviors.json",
+    "sha256": "1be77a2e6ee183b006c1cb34fddbeb888add868ece120b9c1f5921fdd8149dd2"
+  },
+  {
+    "source": "assets/rpg/upgrade-scrolls.json",
+    "sha256": "d32d978b76b88dbbe60c4f6d029c5a1665ac0f9ad993b9cbe29d88b5cea33076"
+  },
+  {
+    "source": "assets/rpg/warrior.png",
+    "sha256": "5ca62b382342d145ef6787dc0687393393a435f3fd1154d4f8b843a2ed77ec7a"
+  },
+  {
+    "source": "assets/third_party/quaternius/knight/Sword.fbx",
+    "sha256": "6318f52dd847cc9c5ca4136a92acc08fe38276261a0ade8a1ada42d9ba88f0ea"
+  },
+  {
+    "source": "assets/three_d/characters/build-report.json",
+    "sha256": "a5dc8cbfb7d80a6eadd1a1ff7185fbdbb02fac38edb39a85b8b1a438daabeb68"
+  },
+  {
+    "source": "assets/three_d/characters/golem.glb",
+    "sha256": "f0f340b7bf656a212b54d7ed4cd0efb72b9ded0224b5ad0adfd565d25513a75b"
+  },
+  {
+    "source": "assets/three_d/characters/golem_0.jpg",
+    "sha256": "f409096a398ad17b7525b053cef0020bc3b9bcbdcd5c82331394f7d26d926cae"
+  },
+  {
+    "source": "assets/three_d/characters/golem_1.jpg",
+    "sha256": "bfb27efa0f02519589829a7338968858df65d35347927b1d32242c34127f2f7f"
+  },
+  {
+    "source": "assets/three_d/characters/golem_2.jpg",
+    "sha256": "daf1ebcfcc02db0e0006ad090b66e754bc86e1a5e4d7a1241ea9617d85a04833"
+  },
+  {
+    "source": "assets/three_d/characters/mage.glb",
+    "sha256": "79346faeddc14202ae4a0be9a193d49026558428ca04c8f878536b7e01fe2fa0"
+  },
+  {
+    "source": "assets/three_d/characters/mage_0.jpg",
+    "sha256": "f1d661b1f38cfdab99271f402a849079c605ce9387f36355f14490b031e896a2"
+  },
+  {
+    "source": "assets/three_d/characters/mage_1.jpg",
+    "sha256": "69bd13b5afe4411f07cd43be82f02ecbb8970d45d61224751f5fbaa96f61022d"
+  },
+  {
+    "source": "assets/three_d/characters/mage_2.jpg",
+    "sha256": "4070620a2b76e408268bb464cd522948c0b195617b427e5ee0e436ecc7f125da"
+  },
+  {
+    "source": "assets/three_d/characters/mage_texture_0.png",
+    "sha256": "2c94c2c3807d2ca5165e2dd6437e53eb3cda96358a221b24e4374b956b64b605"
+  },
+  {
+    "source": "assets/three_d/characters/mage_texture_0_metallic_roughness.png",
+    "sha256": "2a96d34c362603e5fa88cd197866fcab8abb7a9de5a9d1853a4d5e4f443cf695"
+  },
+  {
+    "source": "assets/three_d/characters/priest.glb",
+    "sha256": "453cee1e7d20116780cc9e0d6c6b2c7fd644ec3ca2daaff50aab8ba34e9cfa06"
+  },
+  {
+    "source": "assets/three_d/characters/priest_0.jpg",
+    "sha256": "6de528aa80f29a55f46fd17b4ff0d851efcac5926b59b995138c8b893a6e4064"
+  },
+  {
+    "source": "assets/three_d/characters/priest_1.jpg",
+    "sha256": "342758a9ab77632272f4e06555c225f75b384f3bb921c434b4f9d923a053c9ff"
+  },
+  {
+    "source": "assets/three_d/characters/priest_2.jpg",
+    "sha256": "d031098e1d93b5a06ace5502af703ab5c2980639dfe78e0383a04cea5055b0a3"
+  },
+  {
+    "source": "assets/three_d/characters/priest_texture_0.png",
+    "sha256": "692341ccae9cfa969d1b6b0a5a36a76ffa61a62359d7efd544e330eb143a9583"
+  },
+  {
+    "source": "assets/three_d/characters/priest_texture_0_metallic_roughness.png",
+    "sha256": "bae05b8ac8f2dc64faaa2497067dd04059b027501ef64ad825868072deaf056a"
+  },
+  {
+    "source": "assets/three_d/characters/rigged-build-report.json",
+    "sha256": "f118774a877d02108bc1e51ccfb860e23beb355abb56039adfcb82e38afaa159"
+  },
+  {
+    "source": "assets/three_d/characters/rogue.glb",
+    "sha256": "50a0abe1cd5ed4d989d2e764328b0e7977b5a81459aeb8cc59c52c0f1e461bff"
+  },
+  {
+    "source": "assets/three_d/characters/rogue_0.jpg",
+    "sha256": "348ecffbe49bc57595f9c5a9d394b0574aa80533d515a4a439910a611b54f328"
+  },
+  {
+    "source": "assets/three_d/characters/rogue_1.jpg",
+    "sha256": "54a74edd150e00143092ef59848782413fa9385cf0d591bfe9ff9c613f0fe350"
+  },
+  {
+    "source": "assets/three_d/characters/rogue_2.jpg",
+    "sha256": "64324c5f8194f7874c737c8f2220ee95b7bcdd929e8f4690de455a803b7b6ab5"
+  },
+  {
+    "source": "assets/three_d/characters/rogue_texture_0.png",
+    "sha256": "5d7542b22f8667152e7cb521960d03942854ede99c945535fa121c19ecc4790f"
+  },
+  {
+    "source": "assets/three_d/characters/rogue_texture_0_metallic_roughness.png",
+    "sha256": "aca7f010c1ce0cbf54af4fe5dc414235445cf52a9e4762a600c65f3841382be5"
+  },
+  {
+    "source": "assets/three_d/characters/warrior.glb",
+    "sha256": "86e0eb327b9bfd76316aa3926be15389513eeca56d05d8f41c6a0330575e0de4"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_0.jpg",
+    "sha256": "f37649b4bcf82f41610d1061c2343c89bbc5ddb4c8d53b8b7daf50b89218e04e"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_1.jpg",
+    "sha256": "d597e6091977b97bb88a763929432603a0ad585b1617434d5c20a698b2e9a410"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_2.jpg",
+    "sha256": "5af63517b0f4b1ea335ceffa6a1d3e4dc06492db30e2a8ad340a0dbfc612e4db"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_light.glb",
+    "sha256": "adfa1891b31f7ff4ee2d6aaf51832d07b3a9e7cfe83fe7fe5e6e57995a08b627"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_light_0.jpg",
+    "sha256": "3028a0ceb9a039e3db4fe4d51cdbfc67a54bb78ea8dd981098551662a9c1196d"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_light_1.jpg",
+    "sha256": "0bb8d9cacd85e9787bbbc9780ab41c0b3a5047212bc87bbdad44e192fee0c83b"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_light_2.jpg",
+    "sha256": "936db8269a9a5479446b216d5cc6b76c5261304472db7eb3d95a0b4f9876ffd8"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_light_texture_0.png",
+    "sha256": "dbdc9b971c0cbc96db34d174c6bd82a885a16046aa031fcd964d22e5e9130aa9"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_light_texture_0_metallic_roughness.png",
+    "sha256": "e001748d7f9ac47b00d197d965ca8d8e86171e5f87514bfc848c7025db4f6791"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_texture_0.png",
+    "sha256": "927aca001cf26ea3cba6fa8be624742b66d05c918c5f3ce85817b314232677b5"
+  },
+  {
+    "source": "assets/three_d/characters/warrior_texture_0_metallic_roughness.png",
+    "sha256": "aa6c6801180081c89fafe8088bd6cb6eb5839d5d1ebe9243d1dd0b7b2ffa6b98"
+  },
+  {
+    "source": "assets/three_d/environment/barracks.glb",
+    "sha256": "8557e58c3eba7f40d6f9531c5a985e32d5acb35271798dc0a47ef09f055ad4b9"
+  },
+  {
+    "source": "assets/three_d/environment/barracks_0.jpg",
+    "sha256": "e2eda46e3f21bb9f2c53a0553802e97b1ab3bf474a8ad60f9ce5b2cac2446f5a"
+  },
+  {
+    "source": "assets/three_d/environment/barracks_1.jpg",
+    "sha256": "986eff0b67d181fe8895d8f5ce69d4d8c3733d6511aa4457e79a14ead5161720"
+  },
+  {
+    "source": "assets/three_d/environment/barracks_2.jpg",
+    "sha256": "a573ec63e4cba55916c48acd2de321d0b964ee3c175e88484c1609bd1432b0d0"
+  },
+  {
+    "source": "assets/three_d/environment/oak.glb",
+    "sha256": "79ab6324a746b509e7874a3588e6c67cfefd37e38cf01fadf9a4b0795af421a4"
+  },
+  {
+    "source": "assets/three_d/environment/oak_0.jpg",
+    "sha256": "7e92b5e3b013990d687b49411452a3f680d45711e487361a63d67858c6c8f2a5"
+  },
+  {
+    "source": "assets/three_d/environment/oak_1.jpg",
+    "sha256": "f38ad1c213d3bd6862606b9447cd63cf28ed3f788c61dfed1185d15e4b461bbc"
+  },
+  {
+    "source": "assets/three_d/environment/oak_2.jpg",
+    "sha256": "a6532f604ec9d55d4df5ecd0cbf1d735b602f16dd3b318f3c08e3de57e8015a3"
+  },
+  {
+    "source": "assets/three_d/environment/rock.glb",
+    "sha256": "6636e91a0b004bfd04a8597df246c72459765abe4893351f54bde59128498945"
+  },
+  {
+    "source": "assets/three_d/environment/rock_0.jpg",
+    "sha256": "c77a636d80b0eb51695d062df6aa6f0dcbb8a9be19e4470d77d4549a6045d4a1"
+  },
+  {
+    "source": "assets/three_d/environment/rock_1.jpg",
+    "sha256": "2eb122f4ed0f32454c614b5aef216ccb5aea026561fba578b2fb7c8b6c2ecf69"
+  },
+  {
+    "source": "assets/three_d/environment/rock_2.jpg",
+    "sha256": "dafab26a9a5d07ec7773e7971a54aca65a9d420c1939734546607cfa2786586b"
+  },
+  {
+    "source": "assets/three_d/environment/temple.glb",
+    "sha256": "b3ce9ffb6446b9356dde0dbdfb352fff3c3e29415d8cc0b68eb9e14568a1a5e1"
+  },
+  {
+    "source": "assets/three_d/environment/temple_0.jpg",
+    "sha256": "f8eab6337230cc98b4473a4d8c8240375e2dded8be42ea90a9b1573bb6a2dd5a"
+  },
+  {
+    "source": "assets/three_d/environment/temple_1.jpg",
+    "sha256": "09455743d7460a4f81152b98ea94bcafbc1d7c954408684b94d1c6518d34b91c"
+  },
+  {
+    "source": "assets/three_d/environment/temple_2.jpg",
+    "sha256": "f5a21838555ccbebb854da0b952dd4b00f1408d60e5face9741a5857f14f4e6a"
+  },
+  {
+    "source": "assets/three_d/terrain.gdshader",
+    "sha256": "ace37d325c00fcc5196f4f425226a4aa90e883fc89bbd6896441b70c32b9ddbc"
+  },
+  {
+    "source": "assets/three_d/weapons/bow.glb",
+    "sha256": "44b32afe9dc75ff4f54e0543c704ff9a7d87679bba635afe52c0c7ce833340a5"
+  },
+  {
+    "source": "assets/three_d/weapons/bow_0.jpg",
+    "sha256": "ecb99a8a6419052422a0f79b5ea4486f385fba022b015b8731e79aa83be487b7"
+  },
+  {
+    "source": "assets/three_d/weapons/bow_1.jpg",
+    "sha256": "81bd29c3fe5fe06402494b8c940f2232ee3cdf93a08d58c469146e73936471f1"
+  },
+  {
+    "source": "assets/three_d/weapons/bow_2.jpg",
+    "sha256": "300e6ae1ec54bcad3fdc239d6deb15c99ac9156c8bb65d28d555f58015068f39"
+  },
+  {
+    "source": "assets/three_d/weapons/dagger.glb",
+    "sha256": "6b70d11170b4516bb5cb708dbaafe71fb2b01465fc2f9a8103b534a5899faf47"
+  },
+  {
+    "source": "assets/three_d/weapons/dagger_0.jpg",
+    "sha256": "918d63e1a6b8acb145cc8f98382c4a756b9591787894753bdd1d26f48d3f960c"
+  },
+  {
+    "source": "assets/three_d/weapons/dagger_1.jpg",
+    "sha256": "72843a3ef1a4da3ce08a380060a70a1baf67df6f67b5a9026f910ee62474fa41"
+  },
+  {
+    "source": "assets/three_d/weapons/dagger_2.jpg",
+    "sha256": "e6d3e896434df4797328a0ec794f6ead5fac254ebfe22b69f5fa3786f1d5645a"
+  },
+  {
+    "source": "assets/three_d/weapons/mace.glb",
+    "sha256": "bd78e4d38c491c1d614ec6473a2889dafcc312c234e2802360d1568bda56b5c0"
+  },
+  {
+    "source": "assets/three_d/weapons/mace_0.jpg",
+    "sha256": "ab5e2ee5c83894705c80cf9f3e18bbb28255ab3aabca7f131e9344db604556af"
+  },
+  {
+    "source": "assets/three_d/weapons/mace_1.jpg",
+    "sha256": "9aca2875f92fba2c4d9d0473769d1d9f21cb2ca6b47a5e13b33a21fb6040023f"
+  },
+  {
+    "source": "assets/three_d/weapons/mace_2.jpg",
+    "sha256": "adc21f2d48117e039d78ab53ed9edc2c06fbf96028522b879a27867159d851ca"
+  },
+  {
+    "source": "assets/three_d/weapons/shield.glb",
+    "sha256": "8a1fd2bebae8bf488f641ef21b11b6d96a47c6b193fe4cab8b08a39ab9f28831"
+  },
+  {
+    "source": "assets/three_d/weapons/shield_0.jpg",
+    "sha256": "3372bd53cdad7fc787db86aa1ea1c372d4f84e1e064fb222943a5ac35a128606"
+  },
+  {
+    "source": "assets/three_d/weapons/shield_1.jpg",
+    "sha256": "99e2d43055784f7a1fec5c2976053eaea5f53cda1948c809071a8ecdd1dfeb14"
+  },
+  {
+    "source": "assets/three_d/weapons/shield_2.jpg",
+    "sha256": "fc540d556f7e03b71dc1d21669829a18e013b087fd5d02b693a1cbdf0accc3db"
+  },
+  {
+    "source": "assets/three_d/weapons/staff.glb",
+    "sha256": "2304d798edf6055ba007495de52420dc20efa233411ba79de66e132c76d789d0"
+  },
+  {
+    "source": "assets/three_d/weapons/staff_0.jpg",
+    "sha256": "1e2004e8455b6f71c34b00b90f2bd71725d6005ea23ae4cce4d8193637ff1143"
+  },
+  {
+    "source": "assets/three_d/weapons/staff_1.jpg",
+    "sha256": "33152cc3dc487d38533019bdfd58e99845a9ad9ff49d35a582191e1f55e2a01a"
+  },
+  {
+    "source": "assets/three_d/weapons/staff_2.jpg",
+    "sha256": "686f1bb80cb6b66c9643dc638d85ffea55719b3c5e5cafbf36424d83328230d5"
+  },
+  {
+    "source": "scenes/three_d/modular_warrior.tscn",
+    "sha256": "b6a677fe5306ba16e5328e187358d582a8d433ad241a4f5525d8ea00aedfadc6"
+  },
+  {
+    "source": "scripts/adventure.gd",
+    "sha256": "bbb3e70aec45a1879d919e14c547785a9868ca17e12ab9351633c8273fd9de7e"
+  },
+  {
+    "source": "scripts/adventure_3d_coordinates.gd",
+    "sha256": "d750607efbc9057c5ebe118d70860a7ac7c9e51404e800db254bcaf60ba529c8"
+  },
+  {
+    "source": "scripts/armory.gd",
+    "sha256": "99a5bffa257f11dc11659e471a643cf4414e18395ae69bf0bd4180e9f5e3f05c"
+  },
+  {
+    "source": "scripts/ashen_desert.gd",
+    "sha256": "af1a26b34e14dcd6ffe98070b2af95a1b585a13dfa722168d77231d520a2bdbd"
+  },
+  {
+    "source": "scripts/ashen_desert_map.gd",
+    "sha256": "6cb14f22227ccd8a36e0390ead92464d30e2abce83ff0990f64b4e383f63705e"
+  },
+  {
+    "source": "scripts/biomes.gd",
+    "sha256": "e1b076706009759d81bf9d563f4fda3f0daa186e50c7d56a894a41ec236de831"
+  },
+  {
+    "source": "scripts/civilization.gd",
+    "sha256": "885b6318fe532c8e8ab15c0f9a424b650dd65c2abf2d726227672a28cc764af4"
+  },
+  {
+    "source": "scripts/colony.gd",
+    "sha256": "0054d73a147a37069ec3059e2dbf8d674bc87185c2e563718d979be6dec241be"
+  },
+  {
+    "source": "scripts/combat_rules.gd",
+    "sha256": "74778bdc445a92a456d648fa9abe06836187b5fe35950829a4df5b0c04124799"
+  },
+  {
+    "source": "scripts/cosmetics.gd",
+    "sha256": "9ce59133af0682f60832d5b9fdd412d2f6b9037df7c350bbd7fbcaef90b938f8"
+  },
+  {
+    "source": "scripts/ecosystem.gd",
+    "sha256": "0acb7c531e7a63326df222cfc4a8af7a11c9a4cd823ad941c758003c1a2e1ed6"
+  },
+  {
+    "source": "scripts/equipment_3d_profile.gd",
+    "sha256": "53ff5778e5d7f460353657506c72bb38d0a934853ec8c9e81dbe26512868b629"
+  },
+  {
+    "source": "scripts/equipment_sets.gd",
+    "sha256": "99e256057c208eefb206059b50f8a48b3740a53880d40ed8ead5ac9da5c6fbef"
+  },
+  {
+    "source": "scripts/estate.gd",
+    "sha256": "d09b5d053bc80b34a5ce730f403b5e4ec592bc3b9e6efe587e7b32acaa57e87b"
+  },
+  {
+    "source": "scripts/hero.gd",
+    "sha256": "ff1aff2fbdb54f7426d18d55a7ae125c187e21d0cc00805c813dd9300da6e299"
+  },
+  {
+    "source": "scripts/industry.gd",
+    "sha256": "53e07d3090b7bfc5776a90371fa4a23335c0166cc0e4332aabe984ca91d44f32"
+  },
+  {
+    "source": "scripts/iron_hills_map.gd",
+    "sha256": "40058c66d4fa6345451ba559c341d905bf4d42c6998e937c361183436542a0e5"
+  },
+  {
+    "source": "scripts/kingdom.gd",
+    "sha256": "b80c0bd4d2a4b13d2e17009071f63d05e0deffc783e81ea771c0cf008b0468e7"
+  },
+  {
+    "source": "scripts/living_stories.gd",
+    "sha256": "87f6b9124d50abc0b43ea3ca6c028930e4568993aa0fdf21c8993db60fb0a87a"
+  },
+  {
+    "source": "scripts/military.gd",
+    "sha256": "16b2999151ace585d0aead7495af336ee4c77847d1c0e760592107c2426ac2de"
+  },
+  {
+    "source": "scripts/modular_3d_actor.gd",
+    "sha256": "fd5ad1118dca8f0982a1d2a6a2e44dc459f1fedccefc8efb30ac8a2768981561"
+  },
+  {
+    "source": "scripts/parallel_play.gd",
+    "sha256": "7a260fa3a812a945f057bea508cea736902c196cf06f8abdab721d159f3c0e4e"
+  },
+  {
+    "source": "scripts/persistence.gd",
+    "sha256": "2375d2dec47b3e556f048fb3841aed0a94a2112d81a00078be33447840d561f8"
+  },
+  {
+    "source": "scripts/planet_showcase.gd",
+    "sha256": "cd8b3b49ffe17e194e96cf326e1026c485e0fdf72bf4cad546953c1430eb3279"
+  },
+  {
+    "source": "scripts/realm_roster.gd",
+    "sha256": "b0e823c798202038564faf829196c612859691e8ed70caf921f758a3db313398"
+  },
+  {
+    "source": "scripts/regions.gd",
+    "sha256": "0a7994e4a0a0338efb2aef22da2624bc37473eab092dbc375b48fe5ebd602868"
+  },
+  {
+    "source": "scripts/rpg_progression.gd",
+    "sha256": "6847ce4d06eeeedca6ad59d25405b2cd88790f7cd5c201c940986c8b4a66512f"
+  },
+  {
+    "source": "scripts/sanctuary.gd",
+    "sha256": "3cf079aac8d55ff858332a81e82af0e44d1c4efc1e2229858c9c62b394f4c4f1"
+  },
+  {
+    "source": "scripts/sanctuary_map.gd",
+    "sha256": "8c10dfe2303cfc2964b6152411bb334fb069fd08cfc4dd584b13514ffe703e7f"
+  },
+  {
+    "source": "scripts/settlement_layout.gd",
+    "sha256": "8deaad1aefef667bf6be102c26907c3582b68c32cc3f4eca5688fd3aca923db9"
+  },
+  {
+    "source": "scripts/trade.gd",
+    "sha256": "a595d2af69a4a62ea5d63a3e703c22d73b20dde208575a3e0934b00da2f23914"
+  },
+  {
+    "source": "scripts/wildwood_map.gd",
+    "sha256": "80ee30b6e0d1715859b8fea9dd07583129efcdef2d14f1782daeacc05e0f3f39"
+  },
+  {
+    "source": "scripts/world_connections.gd",
+    "sha256": "5f33282717e017e12d9062289ad66cec7bc3162240eace33f752a9e990eac9a0"
+  },
+  {
+    "source": "scripts/world_gen.gd",
+    "sha256": "adf3673a18d1cd668da4c67c7cf809b41294350759268a25cd2dbca072b7f299"
+  }
+]

@@ -48,10 +48,13 @@ func from_dict(data: Dictionary) -> void:
 		clear()
 		return
 
-	var item = ItemDatabase.get_item(item_id)
+	var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(item_id)
 	if not item:
 		clear()
 		return
 
 	var max_quantity = item.max_stack if item.stackable else 1
 	quantity = clampi(quantity, 1, max_quantity)
+
+
+

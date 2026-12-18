@@ -1,0 +1,122 @@
+[
+  {
+    "input": "assets/three_d/characters/golem.glb",
+    "output": "assets/three_d/characters/golem.glb",
+    "triangles_before": 23994,
+    "triangles_after": 23994,
+    "max_relative_error": 0,
+    "bytes": 8969724
+  },
+  {
+    "input": "assets/three_d/characters/mage.glb",
+    "output": "assets/three_d/characters/mage.glb",
+    "triangles_before": 12042,
+    "triangles_after": 12042,
+    "max_relative_error": 0,
+    "bytes": 8822376
+  },
+  {
+    "input": "assets/three_d/characters/priest.glb",
+    "output": "assets/three_d/characters/priest.glb",
+    "triangles_before": 12265,
+    "triangles_after": 12265,
+    "max_relative_error": 0,
+    "bytes": 9875212
+  },
+  {
+    "input": "assets/three_d/characters/rogue.glb",
+    "output": "assets/three_d/characters/rogue.glb",
+    "triangles_before": 12469,
+    "triangles_after": 12469,
+    "max_relative_error": 0,
+    "bytes": 9331096
+  },
+  {
+    "input": "assets/three_d/characters/warrior.glb",
+    "output": "assets/three_d/characters/warrior.glb",
+    "triangles_before": 12103,
+    "triangles_after": 12103,
+    "max_relative_error": 0,
+    "bytes": 9983268
+  },
+  {
+    "input": "assets/three_d/characters/warrior_light.glb",
+    "output": "assets/three_d/characters/warrior_light.glb",
+    "triangles_before": 23996,
+    "triangles_after": 23996,
+    "max_relative_error": 0,
+    "bytes": 8121100
+  },
+  {
+    "input": "assets/third_party/meshy/temple_source.glb",
+    "output": "assets/three_d/environment/temple.glb",
+    "triangles_before": 237392,
+    "triangles_after": 29998,
+    "max_relative_error": 0.0010910977143794298,
+    "bytes": 8982148
+  },
+  {
+    "input": "assets/third_party/meshy/barracks_source.glb",
+    "output": "assets/three_d/environment/barracks.glb",
+    "triangles_before": 216014,
+    "triangles_after": 30000,
+    "max_relative_error": 0.0008399371872656047,
+    "bytes": 8584212
+  },
+  {
+    "input": "assets/third_party/meshy/oak_source.glb",
+    "output": "assets/three_d/environment/oak.glb",
+    "triangles_before": 797632,
+    "triangles_after": 5906,
+    "max_relative_error": 0.011045084334909916,
+    "bytes": 9039356
+  },
+  {
+    "input": "assets/third_party/meshy/staff_source.glb",
+    "output": "assets/three_d/weapons/staff.glb",
+    "triangles_before": 345336,
+    "triangles_after": 3000,
+    "max_relative_error": 0.0029954002238810062,
+    "bytes": 8815820
+  },
+  {
+    "input": "assets/third_party/meshy/mace_source.glb",
+    "output": "assets/three_d/weapons/mace.glb",
+    "triangles_before": 597408,
+    "triangles_after": 3000,
+    "max_relative_error": 0.004366319626569748,
+    "bytes": 9696484
+  },
+  {
+    "input": "assets/third_party/meshy/bow_source.glb",
+    "output": "assets/three_d/weapons/bow.glb",
+    "triangles_before": 177620,
+    "triangles_after": 3000,
+    "max_relative_error": 0.001061526476405561,
+    "bytes": 7547100
+  },
+  {
+    "input": "assets/third_party/meshy/dagger_source.glb",
+    "output": "assets/three_d/weapons/dagger.glb",
+    "triangles_before": 323762,
+    "triangles_after": 2998,
+    "max_relative_error": 0.002332184463739395,
+    "bytes": 8648668
+  },
+  {
+    "input": "assets/third_party/meshy/shield_source.glb",
+    "output": "assets/three_d/weapons/shield.glb",
+    "triangles_before": 587932,
+    "triangles_after": 3000,
+    "max_relative_error": 0.00784786231815815,
+    "bytes": 8836332
+  },
+  {
+    "input": "assets/third_party/meshy/rock_source.glb",
+    "output": "assets/three_d/environment/rock.glb",
+    "triangles_before": 1103676,
+    "triangles_after": 4000,
+    "max_relative_error": 0.007981267757713795,
+    "bytes": 8277816
+  }
+]

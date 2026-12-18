@@ -65,6 +65,14 @@ func loot_point(loot: Dictionary) -> Vector2:
 	return point
 func pick_at(screen: Vector2) -> bool:
 	if a.frozen or a.rpg_overlay:return false
+	if is_instance_valid(a.battlefield_3d):
+		var found_id=0;var radius=40.0
+		for loot in run_data().loot:
+			if loot.taken:continue
+			var distance=a.battlefield_3d.project(Vector2(loot.x,loot.y),0.3).distance_to(screen)
+			if distance<radius:radius=distance;found_id=int(loot.id)
+		if found_id>0:selected_loot=found_id;a.interact();return true
+		return false
 	var nearest=28.0;var found={}
 	for loot in run_data().loot:
 		if loot.taken:continue

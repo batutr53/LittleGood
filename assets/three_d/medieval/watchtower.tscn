@@ -1,0 +1,317 @@
+[gd_scene load_steps=50 format=3]
+[sub_resource type="StandardMaterial3D" id="stone"]
+albedo_color = Color(0.42, 0.43, 0.37, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="lightstone"]
+albedo_color = Color(0.61, 0.58, 0.46, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="wood"]
+albedo_color = Color(0.24, 0.14, 0.08, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="plank"]
+albedo_color = Color(0.43, 0.29, 0.16, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="roof"]
+albedo_color = Color(0.28, 0.17, 0.15, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="metal"]
+albedo_color = Color(0.13, 0.15, 0.15, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="cloth"]
+albedo_color = Color(0.46, 0.13, 0.1, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="flame"]
+albedo_color = Color(1, 0.46, 0.08, 1)
+roughness = 0.85
+shading_mode = 0
+emission_enabled = true
+emission = Color(1, 0.25, 0.02, 1)
+emission_energy_multiplier = 2.0
+[sub_resource type="BoxMesh" id="m1"]
+size = Vector3(0.26, 3.6, 0.26)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m2"]
+size = Vector3(0.26, 3.6, 0.26)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m3"]
+size = Vector3(0.26, 3.6, 0.26)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m4"]
+size = Vector3(0.26, 3.6, 0.26)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m5"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m6"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m7"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m8"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m9"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m10"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m11"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m12"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m13"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m14"]
+size = Vector3(0.25, 0.16, 2.65)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m15"]
+size = Vector3(2.7, 0.15, 0.15)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m16"]
+size = Vector3(0.12, 0.75, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m17"]
+size = Vector3(0.12, 0.75, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m18"]
+size = Vector3(0.12, 0.75, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m19"]
+size = Vector3(2.7, 0.15, 0.15)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m20"]
+size = Vector3(0.12, 0.75, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m21"]
+size = Vector3(0.12, 0.75, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m22"]
+size = Vector3(0.12, 0.75, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m23"]
+size = Vector3(0.15, 0.15, 2.5)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m24"]
+size = Vector3(0.15, 0.15, 2.5)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m25"]
+size = Vector3(0.16, 2.8, 0.18)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m26"]
+size = Vector3(0.16, 2.8, 0.18)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m27"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m28"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m29"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m30"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m31"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m32"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m33"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m34"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m35"]
+size = Vector3(0.65, 0.09, 0.12)
+material = SubResource("plank")
+[sub_resource type="BoxMesh" id="m36"]
+size = Vector3(0.09, 3.3, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m37"]
+size = Vector3(0.09, 3.3, 0.12)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m38"]
+size = Vector3(1.75, 0.18, 3.1)
+material = SubResource("roof")
+[sub_resource type="BoxMesh" id="m39"]
+size = Vector3(1.75, 0.18, 3.1)
+material = SubResource("roof")
+[sub_resource type="BoxMesh" id="m40"]
+size = Vector3(0.07, 1.5, 0.07)
+material = SubResource("wood")
+[sub_resource type="BoxMesh" id="m41"]
+size = Vector3(0.75, 0.5, 0.04)
+material = SubResource("cloth")
+[node name="watchtower" type="Node3D"]
+[node name="Post1" type="MeshInstance3D" parent="."]
+position = Vector3(-1, 1.8, -1)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m1")
+[node name="Post2" type="MeshInstance3D" parent="."]
+position = Vector3(-1, 1.8, 1)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m2")
+[node name="Post3" type="MeshInstance3D" parent="."]
+position = Vector3(1, 1.8, -1)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m3")
+[node name="Post4" type="MeshInstance3D" parent="."]
+position = Vector3(1, 1.8, 1)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m4")
+[node name="Deck5" type="MeshInstance3D" parent="."]
+position = Vector3(-1.2, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m5")
+[node name="Deck6" type="MeshInstance3D" parent="."]
+position = Vector3(-0.9299999999999999, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m6")
+[node name="Deck7" type="MeshInstance3D" parent="."]
+position = Vector3(-0.6599999999999999, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m7")
+[node name="Deck8" type="MeshInstance3D" parent="."]
+position = Vector3(-0.3899999999999999, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m8")
+[node name="Deck9" type="MeshInstance3D" parent="."]
+position = Vector3(-0.11999999999999988, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m9")
+[node name="Deck10" type="MeshInstance3D" parent="."]
+position = Vector3(0.15000000000000013, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m10")
+[node name="Deck11" type="MeshInstance3D" parent="."]
+position = Vector3(0.42000000000000015, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m11")
+[node name="Deck12" type="MeshInstance3D" parent="."]
+position = Vector3(0.6900000000000002, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m12")
+[node name="Deck13" type="MeshInstance3D" parent="."]
+position = Vector3(0.9600000000000002, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m13")
+[node name="Deck14" type="MeshInstance3D" parent="."]
+position = Vector3(1.2300000000000002, 3, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m14")
+[node name="Rail15" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.7, -1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m15")
+[node name="RailingPost16" type="MeshInstance3D" parent="."]
+position = Vector3(-1, 3.4, -1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m16")
+[node name="RailingPost17" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.4, -1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m17")
+[node name="RailingPost18" type="MeshInstance3D" parent="."]
+position = Vector3(1, 3.4, -1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m18")
+[node name="Rail19" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.7, 1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m19")
+[node name="RailingPost20" type="MeshInstance3D" parent="."]
+position = Vector3(-1, 3.4, 1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m20")
+[node name="RailingPost21" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.4, 1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m21")
+[node name="RailingPost22" type="MeshInstance3D" parent="."]
+position = Vector3(1, 3.4, 1.2)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m22")
+[node name="Rail23" type="MeshInstance3D" parent="."]
+position = Vector3(-1.2, 3.7, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m23")
+[node name="Rail24" type="MeshInstance3D" parent="."]
+position = Vector3(1.2, 3.7, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m24")
+[node name="Brace25" type="MeshInstance3D" parent="."]
+position = Vector3(-1, 1.8, 0)
+rotation = Vector3(0, 0, 0.65)
+mesh = SubResource("m25")
+[node name="Brace26" type="MeshInstance3D" parent="."]
+position = Vector3(1, 1.8, 0)
+rotation = Vector3(0, 0, -0.65)
+mesh = SubResource("m26")
+[node name="LadderRung27" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.3, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m27")
+[node name="LadderRung28" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.62, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m28")
+[node name="LadderRung29" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.94, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m29")
+[node name="LadderRung30" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.26, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m30")
+[node name="LadderRung31" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.58, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m31")
+[node name="LadderRung32" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.9000000000000001, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m32")
+[node name="LadderRung33" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.2199999999999998, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m33")
+[node name="LadderRung34" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.54, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m34")
+[node name="LadderRung35" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.86, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m35")
+[node name="Ladder36" type="MeshInstance3D" parent="."]
+position = Vector3(-0.35, 1.65, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m36")
+[node name="Ladder37" type="MeshInstance3D" parent="."]
+position = Vector3(0.35, 1.65, 1.18)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m37")
+[node name="Roof38" type="MeshInstance3D" parent="."]
+position = Vector3(-0.7, 4.2, 0)
+rotation = Vector3(0, 0, 0.38)
+mesh = SubResource("m38")
+[node name="Roof39" type="MeshInstance3D" parent="."]
+position = Vector3(0.7, 4.2, 0)
+rotation = Vector3(0, 0, -0.38)
+mesh = SubResource("m39")
+[node name="Flagpole40" type="MeshInstance3D" parent="."]
+position = Vector3(1.1, 4.5, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m40")
+[node name="Flag41" type="MeshInstance3D" parent="."]
+position = Vector3(1.5, 4.9, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("m41")

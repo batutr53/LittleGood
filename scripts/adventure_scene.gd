@@ -60,6 +60,7 @@ var battle_feedback
 var rpg_experience_bar: ProgressBar
 var experience_label: Label
 var mana_label: Label
+var battlefield_3d
 func enemy_texture(kind: String) -> Texture2D:
 	var painted="res://assets/adventure/"+kind+"-painted-v2.png"
 	return load(painted) if ResourceLoader.exists(painted) else load("res://assets/adventure/"+kind+".svg")
@@ -103,6 +104,11 @@ func _ready() -> void:
 	spell_fx=preload("res://scripts/class_spell_fx.gd").new();spell_fx.reduce_motion=game.ui.reduce_motion;add_child(spell_fx)
 	camera=Camera2D.new();camera.zoom=Vector2.ONE*1.15;camera.position=camera_target();camera.position_smoothing_enabled=false;add_child(camera);camera.make_current()
 	build_hud();targeting=preload("res://scripts/combat_targeting.gd").new();targeting.name="CombatTargeting";add_child(targeting);battle_feedback=preload("res://scripts/combat_feedback.gd").new();battle_feedback.name="CombatFeedback";add_child(battle_feedback);startup_ms=(Time.get_ticks_usec()-started)/1000.0
+	if game.combat_3d_preview:
+		battlefield_3d=load("res://scenes/three_d/battlefield_presenter.tscn").instantiate()
+		battlefield_3d.size=get_viewport_rect().size
+		add_child(battlefield_3d)
+		move_child(battlefield_3d,0)
 func regional_prop(key: String,point: Vector2,size: float,anchor: float,alpha: float=1.0) -> void:
 	var base=Node2D.new();base.position=point;actors.add_child(base)
 	var sprite=Sprite2D.new();sprite.texture=regional_textures[key];sprite.position.y=-size*anchor;sprite.scale=Vector2.ONE*size/sprite.texture.get_width();sprite.modulate.a=alpha;base.add_child(sprite)
@@ -271,6 +277,7 @@ func _physics_process(delta: float) -> void:
 			var swing_run=game.world.kingdom.adventure.run
 			spell_fx.weapon_swing(Vector2(swing_run.x,swing_run.y),Vector2(swing_run.facing[0],swing_run.facing[1]),load("res://scripts/armory.gd").glow(game.world,int(game.world.kingdom.adventure.hero.equipment.weapon)))
 		if can_cast and feedback.has("swing"):
+			if is_instance_valid(battlefield_3d):presentation_feedback.append("skill")
 			var cls=game.world.kingdom.adventure.hero.get("class","warrior");var prog=load("res://scripts/rpg_progression.gd").selected(game.world);var index=int(prog.get("bar",[0,1,2])[clampi(int(command.get("skill_slot",0)),0,2)])
 			var run=game.world.kingdom.adventure.run;spell_fx.cast(Vector2(run.x,run.y),cls,index,Vector2(run.facing[0],run.facing[1]))
 		if region=="sanctuary":
@@ -319,6 +326,7 @@ func _physics_process(delta: float) -> void:
 	if (dynamic or effects_were_dynamic) and (region!="sanctuary" or last_effects_clock!=r.clock):effects.queue_redraw();last_effects_clock=int(r.clock)
 	effects_were_dynamic=dynamic
 	presentation_cpu_us+=Time.get_ticks_usec()-frame_started;presentation_steps+=1
+	if is_instance_valid(battlefield_3d):battlefield_3d.sample(delta,direction,presentation_feedback)
 func draw_effects(canvas: Node2D) -> void:
 	for trail in ranged_trails:
 		var head=trail.from.lerp(trail.to,clampf(trail.age/.16,0,1));var direction=(trail.to-trail.from).normalized();var color=Color(.6,.8,1,1-trail.age/.22);canvas.draw_line(head-direction*minf(36,head.distance_to(trail.from)),head,color,3,true);canvas.draw_circle(head,4,color)

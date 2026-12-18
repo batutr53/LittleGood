@@ -40,6 +40,14 @@ func choose(id: int):
 	if OS.has_feature("mobile") and a.game.haptics:Input.vibrate_handheld(12,.2)
 func select_at(screen: Vector2) -> bool:
 	if a.frozen or a.rpg_overlay:return false
+	if is_instance_valid(a.battlefield_3d):
+		var candidate=0;var distance=70.0
+		for enemy in run_data().enemies:
+			if enemy.hp<=0:continue
+			var point=a.battlefield_3d.project(Vector2(enemy.x,enemy.y),0.9)
+			if point.distance_to(screen)<distance:distance=point.distance_to(screen);candidate=int(enemy.id)
+		if candidate>0:choose(candidate);return true
+		clear();return false
 	var found=0;var nearest=INF
 	for e in run_data().enemies:
 		if e.hp<=0:continue
@@ -53,7 +61,7 @@ func select_at(screen: Vector2) -> bool:
 	clear();return false
 func cycle():
 	if a.frozen or a.rpg_overlay:return
-	var candidates=run_data().enemies.filter(func(e):return e.hp>0 and get_viewport_rect().grow(24).has_point(a.get_canvas_transform()*Vector2(e.x,e.y-25)))
+	var candidates=run_data().enemies.filter(func(e):return e.hp>0 and get_viewport_rect().grow(24).has_point(a.battlefield_3d.project(Vector2(e.x,e.y),0.9) if is_instance_valid(a.battlefield_3d) else a.get_canvas_transform()*Vector2(e.x,e.y-25)))
 	candidates.sort_custom(func(left,right):return int(left.id)<int(right.id))
 	if candidates.is_empty():clear();a.message.text=a.say("No visible target. Explore the trail.","Görünen hedef yok. Patikada ilerle.");return
 	var index=-1

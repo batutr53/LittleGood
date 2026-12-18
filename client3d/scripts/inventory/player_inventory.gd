@@ -55,7 +55,7 @@ func equip_from_slot(index: int, item_type: Item.ItemType) -> bool:
 	if not backpack_slot or backpack_slot.is_empty() or not equipped_slot:
 		return false
 
-	var item: Item = ItemDatabase.get_item(backpack_slot.item_id)
+	var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(backpack_slot.item_id)
 	if not item or item.item_type != item_type:
 		return false
 
@@ -187,7 +187,7 @@ func move_item(from_index: int, to_index: int, quantity: int = -1) -> bool:
 	var move_amount = from_slot.quantity if quantity == -1 else quantity
 	move_amount = min(move_amount, from_slot.quantity)
 
-	var item = ItemDatabase.get_item(from_slot.item_id)
+	var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(from_slot.item_id)
 	if not item:
 		return false
 
@@ -210,7 +210,7 @@ func swap_items(from_index: int, to_index: int) -> bool:
 		return false
 
 	if from_slot.item_id == to_slot.item_id and not from_slot.is_empty() and not to_slot.is_empty():
-		var item = ItemDatabase.get_item(from_slot.item_id)
+		var item: Item = (Engine.get_main_loop() as SceneTree).root.get_node("ItemDatabase").get_item(from_slot.item_id)
 		if item and item.stackable:
 			var total_quantity = from_slot.quantity + to_slot.quantity
 			if total_quantity <= item.max_stack:
@@ -265,3 +265,6 @@ func from_dict(data: Dictionary) -> void:
 	equipped_weapon.from_dict(data.get("equipped_weapon", {}))
 	equipped_hat.from_dict(data.get("equipped_hat", {}))
 	equipped_backpack.from_dict(data.get("equipped_backpack", {}))
+
+
+

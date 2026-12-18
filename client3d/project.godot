@@ -14,8 +14,8 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="LittleGod — 3D Multiplayer Template"
-config/description="This is a foundational template for a 3D multiplayer game, developed in Godot Engine."
+config/name="LittleGod — Age of Kingdoms"
+config/description="A living fantasy realm with online heroes, expeditions and a growing kingdom."
 config/tags=PackedStringArray("3d", "network")
 run/main_scene="res://scenes/level/level.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")

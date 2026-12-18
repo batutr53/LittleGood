@@ -24,6 +24,7 @@ boot_splash/bg_color=Color(0.045, 0.105, 0.14, 1)
 boot_splash/stretch_mode=0
 boot_splash/image="res://assets/lobby/kingdom-dawn-v1.png"
 config/icon="res://assets/icon.svg"
+run/main_scene.combat_3d_preview="res://scenes/three_d/combat_3d_preview.tscn"
 
 [autoload]
 

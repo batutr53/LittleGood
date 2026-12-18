@@ -177,3 +177,4 @@ func _create_hat_item(
 	hat.context_options.append(Item.ContextOptions.EQUIP)
 	hat.context_options.append(Item.ContextOptions.DROP)
 	items[hat.id] = hat
+
